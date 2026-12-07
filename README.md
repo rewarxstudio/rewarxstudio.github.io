@@ -13,7 +13,7 @@ Check the output against your actual product, store requirements, and usage righ
 
 ## Rewarx MCP for Codex, Claude Code and compatible assistants
 
-Connect once, then request product photography, background removal, model imagery, mockups, listing image sets or ad posters in your assistant. Start at the [Rewarx MCP, Agent and Skill page](https://www.rewarx.com/lang/en/rewarx-mcp).
+Connect once, then request product photography, background removal, model imagery, mockups, listing image sets or ad posters in your assistant. Start at the [Rewarx MCP, Agent and Skill page](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207).
 
 Remote MCP endpoint: `https://www.rewarx.com/mcp` (Streamable HTTP, OAuth 2.1).
 
@@ -36,13 +36,13 @@ Example request after connection:
 
 > Check my Rewarx account and estimate credits for one product image. Use my supplied product photo, preserve its logo, color and shape, and propose a clean studio brief. Wait for my approval before generation, then return the result for review.
 
-A skill can retain this workflow as reusable instructions; an agent can coordinate its tool calls and review steps. The [MCP page](https://www.rewarx.com/lang/en/rewarx-mcp) is the entry point for current connection details.
+A skill can retain this workflow as reusable instructions; an agent can coordinate its tool calls and review steps. The [MCP page](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207) is the entry point for current connection details.
 
 ### Download reusable Skills and agent instructions
 
-[Download the workflow starter kit](downloads/rewarx-mcp-workflow-starter-kit.zip), or inspect the [ad-poster copy-review Skill](skills/rewarx-ad-poster-copy-review/SKILL.md), [print-on-demand mockup Skill](skills/print-on-demand-mockup-brief/SKILL.md), and [agent production brief](workflows/rewarx-agent-production-brief.md). The Skill files passed structural validation and offline scenario review; these checks do not establish image-generation performance or an end-to-end client integration.
+[Download the workflow starter kit](downloads/rewarx-mcp-workflow-starter-kit.zip), including five saveable Skills and an agent brief, or inspect the [ad-poster copy-review Skill](skills/rewarx-ad-poster-copy-review/SKILL.md), [print-on-demand mockup Skill](skills/print-on-demand-mockup-brief/SKILL.md), and [agent production brief](workflows/rewarx-agent-production-brief.md). The five Skill files passed structural validation and offline scenario review; these checks do not establish image-generation performance or an end-to-end client integration.
 
-The [MCP workflow library](docs/mcp-workflow-library.md) links all published client, tool and seller guides. For the service and connection entry, use [Rewarx MCP](https://www.rewarx.com/lang/en/rewarx-mcp).
+The [MCP workflow library](docs/mcp-workflow-library.md) links all published client, tool and seller guides. For the service and connection entry, use [Rewarx MCP](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207).
 
 ### Guides for different teams
 
