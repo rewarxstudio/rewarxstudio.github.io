@@ -8,7 +8,7 @@ Start with [Rewarx MCP, Skill and Agent workflows](https://www.rewarx.com/lang/e
 
 ## Downloadable workflow templates
 
-- [Download the workflow starter kit](../downloads/rewarx-mcp-workflow-starter-kit.zip) — five saveable Skill folders and an agent production brief. These are reusable instructions; connect your MCP client before using them.
+- [Download the workflow starter kit](../downloads/rewarx-mcp-workflow-starter-kit.zip) — six saveable Skill folders and an agent production brief. These are reusable instructions; connect your MCP client before using them.
 - [Ad poster copy-review Skill](../skills/rewarx-ad-poster-copy-review/SKILL.md)
 - [Print-on-demand mockup Skill](../skills/print-on-demand-mockup-brief/SKILL.md)
 - [Agent production brief](../workflows/rewarx-agent-production-brief.md)
@@ -18,6 +18,8 @@ For a compatible Codex installation, place an extracted skill folder in your con
 - [multilingual listing image copy](../skills/multilingual-listing-image-copy/SKILL.md)
 - [jewelry detail guard](../skills/jewelry-detail-guard/SKILL.md)
 - [agency client asset manifest](../skills/agency-client-asset-manifest/SKILL.md)
+
+- [Product launch image prioritization Skill](../skills/prioritize-product-launch-images/SKILL.md) — user-weighted attention ranking, dependency blockers and planning-only mode.
 
 ## Published guides
 
@@ -172,4 +174,139 @@ Configure Gemini CLI to connect to the Rewarx MCP server over Streamable HTTP wi
 ### [Use Rewarx Product Visual X with a Brand Style Reference](https://www.rewarx.com/blogs/rewarx-mcp-brand-style-product-visual-x)
 
 Create premium product visuals with Rewarx Product Visual X by combining a source product image, an optional Brand Style reference, extra angles, and a precise art-direction prompt. This guide shows the complete MCP workflow, client setup, parameter design, identity checks, and approval criteria.
+
+
+## Demand-led workflows and seller tasks
+
+### [Create Stationery Product Previews with MCP Mockups](https://www.rewarx.com/blogs/stationery-mcp-print-design-previews)
+
+Use Rewarx mockups to place supplied stationery artwork onto a specified paper product, create several viewing angles, and review the result for legibility, crop, placement, and cutline-related concerns. The output is a visual product preview, not a verified print proof or color-managed manufacturing file.
+
+### [Refresh Product Campaign Images Without Changing the SKU](https://www.rewarx.com/blogs/refresh-product-campaign-without-changing-sku)
+
+Use Rewarx Lookalike to refresh an evergreen campaign by transferring a reference scene's style, lighting, and composition to an unchanged product image. This workflow preserves the product as the campaign's fixed input while separating approved creative changes from immutable SKU attributes, and it adds versioning, diff review, and retry controls for a controlled launch.
+
+### [How to Budget Credits for an Image Generation MCP Workflow](https://www.rewarx.com/blogs/image-generation-mcp-credit-budget)
+
+Build a practical credit-budget worksheet for Rewarx image-generation workflows by defining the selected tool, resolution, requested image count, and an explicit spending cap before generating anything. The worksheet separates estimates from charged actuals, reserves a contingency for unknown outcomes, and routes every generation through the chosen actual tool. It includes a hypothetical arithmetic example, a reusable budget template, and a checklist for approvals and reconciliation.
+
+### [A Skill for Prioritizing Missing Product Launch Images](https://www.rewarx.com/blogs/product-image-mcp-launch-priority-skill)
+
+A reusable SKILL.md workflow for ranking missing product launch images by buyer-question importance, evidence coverage, and production dependency, then requesting only the selected generation through Rewarx product photography after reference gaps are checked.
+
+### [Create Watch Visuals with MCP Without Changing the Dial](https://www.rewarx.com/blogs/watch-mcp-dial-detail-workflow)
+
+Build a targeted watch-image workflow around one exact reference, protecting the dial, indices, hands, window, logo, material, and strap while clearly distinguishing the known actual time from the time shown in a deliberately changed render. This guide uses Rewarx product photography with explicit art direction, review gates, and a practical validation matrix.
+
+### [MCP Product Photography for Ceramic Tableware and Glaze Detail](https://www.rewarx.com/blogs/ceramic-tableware-mcp-glaze-review)
+
+A practical workflow for using Rewarx product photography with ceramic tableware, preserving the identity of the actual bowl, plate, mug, or serving piece while directing lighting, angle, background, and detail shots. The workflow separates factual item attributes from creative presentation, distinguishes a one-of-a-kind glaze from a representative series, and uses idempotent generation settings for controlled retries.
+
+### [How to Check Product Photo Reference Gaps Before an AI Photo Task](https://www.rewarx.com/blogs/product-photo-reference-gap-check)
+
+A practical reference-coverage workflow for deciding whether three product images contain enough visible information to generate a specific product photograph without inventing unseen details.
+
+### [Show Product Packaging and Included Items Accurately with MCP](https://www.rewarx.com/blogs/product-packaging-mcp-included-items)
+
+A practical workflow for using the Rewarx group_shot tool to document what a product actually ships with: separating the retail box, the manual, and the included accessories from props that are only present in the scene, enforcing an exact item count, and using selections so nothing is invented or silently dropped.
+
+### [Create a Made-to-Order Approval Preview with MCP](https://www.rewarx.com/blogs/made-to-order-mcp-approval-preview)
+
+A practical workflow for producing a made-to-order approval preview by applying buyer-approved artwork to an exact blank product, documenting placement options, and tying the selected version to an order reference without exposing personal data. The workflow uses Rewarx MCP’s mockup tool for visual previews while keeping final production approval as an explicit human decision.
+
+### [Product Image Accessibility Handoff for MCP Outputs](https://www.rewarx.com/blogs/mcp-product-image-accessibility-handoff)
+
+Create a human-reviewable accessibility handoff for an actual Rewarx product photography output, including asset selection, informational versus decorative classification, a draft alt text and long description, commerce context, and clear uncertainty flags.
+
+### [How to Choose a Product Image MCP Server for Ecommerce](https://www.rewarx.com/blogs/choose-product-image-mcp-server)
+
+A vendor-neutral worksheet for comparing product-image MCP servers by input contract, specialized output, transport, authentication, job visibility, cost approval, and human review. Rewarx is included as one mapped example—not as a ranked winner—and the worksheet separates documented facts from claims that still need testing.
+
+### [Prepare Wholesale Buyer Product Previews with Rewarx MCP](https://www.rewarx.com/blogs/wholesale-buyer-mcp-product-previews)
+
+Use Rewarx Group Shot to create a buyer-facing visual preview from actual supplied product images. This workflow separates individual units from the ordered case quantity, states whether packaging is included, identifies the exact specification source, labels visual previews as non-proof, and produces a clear visual order and file list without pretending the preview is a PDF or a substitute for verified product specifications.
+
+### [Build a WooCommerce Product Gallery Delivery Manifest with MCP](https://www.rewarx.com/blogs/woocommerce-mcp-gallery-delivery-manifest)
+
+Use Rewarx product photography to create approved product visuals, then hand them off to a human for WooCommerce upload. Build a delivery manifest that separates the featured Product Image from the ordered gallery, records the source SKU, approved files, and draft alt text, and explains how theme cropping can affect the preview.
+
+### [Build a Product Ad Creative Test Plan with MCP](https://www.rewarx.com/blogs/mcp-ad-creative-test-hypothesis)
+
+Create a controlled product-ad creative test plan around Rewarx Studio’s ad poster tool. Define a hypothesis, hold offer, SKU, audience, and core copy constant, vary one composition or scene variable per candidate, record planned inputs in a manifest, and track actual delivery, spend, and outcomes after the test. The plan produces creative assets and a measurement-ready record; it does not publish ads or establish performance outcomes.
+
+### [Plan Pet Accessory Images with MCP Without Misleading Scale](https://www.rewarx.com/blogs/pet-accessory-mcp-size-and-use-scenes)
+
+Use Rewarx template photography to place a real collar, toy, or other pet accessory into a reference scene while keeping scale, species, and use context explicit. The workflow separates product facts from scene cues, preserves the supplied product artwork, records a size ledger, and defines when an animal may be included and when the accessory should remain the only foreground subject.
+
+### [Listing Image Set or Ad Poster: Which MCP Workflow Do You Need?](https://www.rewarx.com/blogs/listing-image-set-vs-ad-poster-mcp)
+
+Choose between rewarx_ecommerce_detail for localized, information-sequenced product listing images and rewarx_ad_poster for campaign posters with verbatim promotional copy. Compare inputs, outputs, approval criteria, production logic, and practical MCP request examples.
+
+### [Create a Crop Handoff for Product Images Across Placements](https://www.rewarx.com/blogs/mcp-product-image-crop-handoff)
+
+A practical crop-planning workflow for turning a product image into a square, portrait, and landscape handoff without pretending that Rewarx provides a deterministic crop editor or export API. It uses the supported aspect_ratio parameter for generation and defines protected bounds, safe areas, and a reviewer checklist for human cropping.
+
+### [Plan a New Product Launch Image Set with MCP](https://www.rewarx.com/blogs/new-product-launch-mcp-shot-coverage)
+
+A practical five-shot launch plan built around buyer questions, using Rewarx product photography to create missing angles from real source images while preserving accurate product appearance.
+
+### [Etsy Product Images with MCP: Keep the Real Photo, Build Supporting Visuals](https://www.rewarx.com/blogs/etsy-mcp-real-photo-supplement-workflow)
+
+A practical Etsy-specific workflow for separating an item's required real photograph from supporting visuals. The process preserves an immutable source file, records which image may fill each gallery slot, applies only permitted crop, resize, watermark, or format changes to the real-photo requirement, and uses Rewarx image_edit for separately approved supporting edits. It also distinguishes POD mockups, custom or personalized items, and items with item-specific exceptions.
+
+### [Product Mockup or Virtual Try-On: Choose by the Required Inputs](https://www.rewarx.com/blogs/mockup-vs-virtual-try-on-product-mcp)
+
+Choose Rewarx product mockups when artwork must be mapped onto a physical product template, and choose virtual try-on when apparel must be placed on a specific person or generated model. Compare input contracts, intended outputs, preservation checks, and two intersecting T-shirt production workflows using the actual Rewarx MCP tools.
+
+### [Turn One Approved Packshot into a Campaign Asset Plan](https://www.rewarx.com/blogs/packshot-to-campaign-mcp-asset-plan)
+
+A practical workflow for using one approved packshot as the authoritative product source in a Rewarx MCP campaign plan. It maps template photography outputs to hero, style, and poster assets, defines a dependency graph, identifies what cannot be inferred from one view, and provides a selected prompt, generation request, and approval hand-off without implying that a single photograph reveals every angle.
+
+### [TikTok Shop Images with MCP: Listing Assets vs. Ad Creative](https://www.rewarx.com/blogs/tiktok-shop-mcp-listing-vs-ad-assets)
+
+Create a seller-reviewed TikTok Shop image workflow that separates truthful listing assets from promotional posters. Use MCP-based production for the promotional queue, preserve product dimensions, quantity, included accessories, compatibility, materials, and functionality, and keep manual approval before any seller upload.
+
+### [Use MCP for Electronics Product Images Without Inventing Ports](https://www.rewarx.com/blogs/electronics-mcp-port-and-accessory-images)
+
+A practical workflow for creating electronics product photographs with Rewarx MCP while keeping visible ports, cable connectors, included accessories, and included case contents grounded in actual source images or approved product documentation. The central rule is simple: generate the scene from a verified product view, but never treat an AI-imagined rear panel as evidence of port placement or compatibility.
+
+### [Product Image Agent or Manual Editor: Which Workflow Fits?](https://www.rewarx.com/blogs/product-image-agent-vs-manual-editor)
+
+Choose between an agent-assisted product-image workflow and manual editing based on artwork control, SKU repetition, approval boundaries, source fidelity, and operational effort. This guide provides three workflow models, concrete handoff contracts, a break-even worksheet, a practical Rewarx request example, and an approval checklist without claiming measured ROI.
+
+### [MCP Image Briefs for Packaged Food Without Inventing Ingredients](https://www.rewarx.com/blogs/food-packaging-mcp-image-brief)
+
+A practical workflow for creating Rewarx product-photography briefs for packaged food while preserving label accuracy, distinguishing a product photograph from a serving illustration, and avoiding unsupported health or certification claims.
+
+### [Use MCP for Eyewear Images While Preserving Frame Details](https://www.rewarx.com/blogs/eyewear-mcp-frame-detail-workflow)
+
+A practical workflow for creating eyewear imagery with Rewarx Model Photography while protecting the recognizable details of the frame. The guide focuses on product photography, supplied reference images, hinge and temple inspection, lens-tint control, geometry, a frame-part checklist, and concrete rejection examples without promising fit, UV protection, or prescription accuracy.
+
+### [Product Photography vs Model Photography in an MCP Workflow](https://www.rewarx.com/blogs/product-photography-vs-model-photography-mcp)
+
+Choose Rewarx product photography for a product-led commercial image and model photography when the product must interact with a person. Compare the actual input contracts, review visible product accuracy, and use two concrete briefs to route an MCP workflow correctly.
+
+### [Which AI Image Tool Needs a Product Photo, Artwork or Scene Reference?](https://www.rewarx.com/blogs/product-visual-tool-selection-reference-types)
+
+A practical routing guide for choosing Rewarx tools when the required source image changes. It distinguishes artwork applied to a physical product, a product placed into an exact reference scene, and a product styled from a reference image or brand guide.
+
+### [Prepare Product Image URLs for an MCP Workflow](https://www.rewarx.com/blogs/product-image-mcp-source-url-preflight)
+
+A practical handoff guide for preparing product images before calling Rewarx product photography through MCP. It explains when to use a public HTTPS URL or base64, how to assess expiry, redirects, formats, and access control, and how to create a deterministic URL-label manifest without exposing private customer assets.
+
+### [MCP Photo Editing for eBay Used Items Without Hiding Condition](https://www.rewarx.com/blogs/ebay-used-item-mcp-photo-editing)
+
+A conservative Rewarx MCP workflow for editing real photos of used eBay items without replacing them with catalog imagery, concealing wear, or changing what the buyer receives. The workflow uses background_removal with optimize_repair disabled, preserves visible scratches, dents, labels, and serial markings, and maintains a before-and-after condition ledger before files are prepared for manual upload.
+
+### [MCP vs REST API for Product Image Workflows](https://www.rewarx.com/blogs/mcp-vs-rest-api-product-image-workflows)
+
+Choose MCP or application-owned REST integration for product-image automation by comparing tool selection, credential ownership, SKU binding, asynchronous jobs, schema discovery, and operational control. Rewarx provides a remote MCP endpoint for model-selected tools, including product photography, template photography, mockups, and localized ecommerce image sets. This guide provides a decision framework and implementation sequence without assuming a fictional Rewarx REST API.
+
+### [MCP Product Images for Bags: Preserve Hardware and Pockets](https://www.rewarx.com/blogs/bags-mcp-hardware-and-pocket-images)
+
+Create bag product photographs with Rewarx product photography while protecting visible hardware, zipper operation, strap length, pocket construction, and supplied interior views. The workflow combines a controlled shot list, source-reference rules, prompt-based preservation guidance, and an explicit review-and-approval field map so generated images remain useful for product listings without inventing capacity or hidden compartments.
+
+### [AI Product Photo Editing or New Photography: Choose the Right Mode](https://www.rewarx.com/blogs/choose-ai-product-image-editing-mode)
+
+Choose between preserving an existing product photo with AI retouching, recreating the product in a new commercial scene, or removing its background for a reusable cutout. This decision guide compares the actual input contracts of image_edit, product_photography, template_photography, lookalike, and background_removal, then assesses one hypothetical product through all three modes without claiming tested output.
 
