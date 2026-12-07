@@ -41,6 +41,11 @@ A skill can retain this workflow as reusable instructions; an agent can coordina
 ### Guides for different teams
 
 - [MCP product photography guide](https://www.rewarx.com/blogs/rewarx-mcp-product-photography-guide)
+- [Claude Code setup and product photography](https://www.rewarx.com/blogs/rewarx-mcp-claude-code-product-photography)
+- [Google Antigravity workflow](https://www.rewarx.com/blogs/rewarx-mcp-google-antigravity-product-visuals)
+- [Cursor and compatible ChatGPT workflows](https://www.rewarx.com/blogs/rewarx-mcp-cursor-chatgpt-image-workflows)
+- [Build a Rewarx-powered image production agent](https://www.rewarx.com/blogs/rewarx-agent-product-image-production)
+- [Agency client image production](https://www.rewarx.com/blogs/rewarx-mcp-agency-client-image-production)
 - [Shopify product image workflow](https://www.rewarx.com/blogs/rewarx-mcp-shopify-product-image-workflow)
 - [Amazon listing image workflow](https://www.rewarx.com/blogs/rewarx-mcp-amazon-listing-image-workflow)
 - [Fashion model and try-on workflow](https://www.rewarx.com/blogs/rewarx-mcp-fashion-model-try-on-workflow)
