@@ -66,3 +66,7 @@ The [integration guide](docs/api-quickstart.md) lists what to verify before conn
 ## Feedback
 
 If a developer guide or product link is incorrect, open a GitHub issue with the URL and expected behavior. Do not include API keys, merchant identifiers, or customer images in a public issue.
+
+## Actual MCP execution example
+
+[See a real cutout request, licensed original and returned image](docs/mcp-cutout-demonstration.md). Includes observed limitations rather than a product-accuracy guarantee.

@@ -2,6 +2,10 @@
 
 Start with [Rewarx MCP, Skill and Agent workflows](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207). Remote MCP endpoint: `https://www.rewarx.com/mcp`.
 
+## Actual MCP execution example
+
+- [Background-removal demonstration: original, arguments and actual output](mcp-cutout-demonstration) — one real job with a CC0 input and a candid review of changed details.
+
 ## Downloadable workflow templates
 
 - [Download the workflow starter kit](../downloads/rewarx-mcp-workflow-starter-kit.zip) — five saveable Skill folders and an agent production brief. These are reusable instructions; connect your MCP client before using them.
