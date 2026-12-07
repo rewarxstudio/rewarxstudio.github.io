@@ -1,0 +1,12 @@
+{
+  "name": "rewarx-studio-plugin-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:rewarx-studio": "node --test tests/rewarx-studio/*.test.mjs",
+    "test": "npm run test:rewarx-studio"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

@@ -11,6 +11,22 @@ Rewarx provides browser-based tools for creating and reviewing product imagery. 
 
 Check the output against your actual product, store requirements, and usage rights before publishing it. Generated imagery alone does not establish marketplace compliance.
 
+## Rewarx MCP for Codex
+
+The remote MCP connection at `https://www.rewarx.com/mcp` supports Streamable HTTP and browser OAuth. It was verified in Codex on December 7, 2026 with an account read and one completed image generation. This is separate from the earlier withdrawn REST API documentation below.
+
+- [MCP setup, use cases and FAQ](docs/rewarx-mcp.md)
+- [Installable Codex plugin package](plugins/rewarx-studio/README.md)
+- [Public tool inventory](plugins/rewarx-studio/docs/tool-inventory.json)
+- [Verification scope and untested paths](plugins/rewarx-studio/docs/verification.md)
+
+```sh
+codex mcp add rewarx --url https://www.rewarx.com/mcp
+codex mcp login rewarx
+```
+
+Start safely: “Check my Rewarx account credits without generating an image.” Generation uses Rewarx credits; estimate and approve cost before creating images. Product images and prompts are processed by Rewarx. Review outputs before commercial use.
+
 ## Developer access
 
 The previous repository documentation included an incorrect API hostname. It has been withdrawn. The public site currently does not provide a verified base URL and request schema for a runnable integration. See the [API access page](https://www.rewarx.com/tools/rewarx-api.html) or contact [studio@rewarx.com](mailto:studio@rewarx.com) for current integration details. Do not send credentials or product images to the former hostname.

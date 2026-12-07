@@ -1,0 +1,11 @@
+# Rewarx Studio
+
+> Rewarx Studio provides product photography and ecommerce image tools. This site documents its remote MCP connection for Codex.
+
+## Integration
+- [MCP setup and FAQ](https://rewarxstudio.github.io/docs/rewarx-mcp.html): endpoint, OAuth, installation, tool names, costs and failure handling.
+- [Official connection guide](https://www.rewarx.com/lang/en/rewarx-mcp): hosted MCP at https://www.rewarx.com/mcp.
+- [Plugin package](https://github.com/rewarxstudio/rewarxstudio.github.io/tree/main/plugins/rewarx-studio): client configuration and verification scope.
+
+## Boundaries
+Generation requires user-supplied images and Rewarx account credits. Estimate cost first. Generated results need product-fidelity and rights review. GitHub distribution does not imply public ChatGPT/Codex directory approval. This package does not document a general-purpose REST API or publish to social or storefront accounts.
