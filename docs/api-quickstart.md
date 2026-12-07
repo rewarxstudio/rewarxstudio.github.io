@@ -1,6 +1,10 @@
 # Rewarx developer integration guide
 
-**Current public entry:** [Rewarx API access page](https://www.rewarx.com/tools/rewarx-api.html)
+**Assistant integration:** [Rewarx MCP setup and workflows](https://www.rewarx.com/lang/en/rewarx-mcp)
+
+Use the remote MCP endpoint `https://www.rewarx.com/mcp` with Streamable HTTP and OAuth 2.1. See the [README connection commands](../README.md#rewarx-mcp-for-codex-claude-code-and-compatible-assistants) and [product photography guide](https://www.rewarx.com/blogs/rewarx-mcp-product-photography-guide).
+
+**REST access enquiries:** [Rewarx API access page](https://www.rewarx.com/tools/rewarx-api.html)
 
 An earlier version of this guide listed `api.rewarxstudio.com` as an API host. That address was incorrect. It is not an integration endpoint and must not receive API keys or product images. The official website is the current contact and access route; a verified machine API base URL is not published here.
 

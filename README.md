@@ -11,9 +11,44 @@ Rewarx provides browser-based tools for creating and reviewing product imagery. 
 
 Check the output against your actual product, store requirements, and usage rights before publishing it. Generated imagery alone does not establish marketplace compliance.
 
-## Developer access
+## Rewarx MCP for Codex, Claude Code and compatible assistants
 
-The previous repository documentation included an incorrect API hostname. It has been withdrawn. The public site currently does not provide a verified base URL and request schema for a runnable integration. See the [API access page](https://www.rewarx.com/tools/rewarx-api.html) or contact [studio@rewarx.com](mailto:studio@rewarx.com) for current integration details. Do not send credentials or product images to the former hostname.
+Connect once, then request product photography, background removal, model imagery, mockups, listing image sets or ad posters in your assistant. Start at the [Rewarx MCP, Agent and Skill page](https://www.rewarx.com/lang/en/rewarx-mcp).
+
+Remote MCP endpoint: `https://www.rewarx.com/mcp` (Streamable HTTP, OAuth 2.1).
+
+Codex:
+
+```sh
+codex mcp add rewarx --url https://www.rewarx.com/mcp
+codex mcp login rewarx
+```
+
+Claude Code:
+
+```sh
+claude mcp add --transport http rewarx https://www.rewarx.com/mcp
+```
+
+Then open `/mcp` in Claude Code to authenticate. Other compatible MCP clients, including custom-server configurations in Cursor and Antigravity, need their own configuration and authentication steps. These instructions do not claim a tested end-to-end Rewarx integration in every client.
+
+Example request after connection:
+
+> Check my Rewarx account and estimate credits for one product image. Use my supplied product photo, preserve its logo, color and shape, and propose a clean studio brief. Wait for my approval before generation, then return the result for review.
+
+A skill can retain this workflow as reusable instructions; an agent can coordinate its tool calls and review steps. The [MCP page](https://www.rewarx.com/lang/en/rewarx-mcp) is the entry point for current connection details.
+
+### Guides for different teams
+
+- [MCP product photography guide](https://www.rewarx.com/blogs/rewarx-mcp-product-photography-guide)
+- [Shopify product image workflow](https://www.rewarx.com/blogs/rewarx-mcp-shopify-product-image-workflow)
+- [Amazon listing image workflow](https://www.rewarx.com/blogs/rewarx-mcp-amazon-listing-image-workflow)
+- [Fashion model and try-on workflow](https://www.rewarx.com/blogs/rewarx-mcp-fashion-model-try-on-workflow)
+- [Ad creative and poster workflow](https://www.rewarx.com/blogs/rewarx-mcp-ad-creative-workflow)
+
+## REST developer access
+
+The previous repository documentation included an incorrect API hostname. It has been withdrawn. This repository does not publish a verified REST API base URL or request schema. Use the MCP endpoint above for the documented assistant connection. See the [API access page](https://www.rewarx.com/tools/rewarx-api.html) or contact [studio@rewarx.com](mailto:studio@rewarx.com) for current integration details. Do not send credentials or product images to the former hostname.
 
 The [integration guide](docs/api-quickstart.md) lists what to verify before connecting a production catalog. Code samples will return once an endpoint, authentication method, input format, and response contract have been confirmed against the live service.
 
