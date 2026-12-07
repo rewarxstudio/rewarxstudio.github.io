@@ -40,7 +40,7 @@ A skill can retain this workflow as reusable instructions; an agent can coordina
 
 ### Download reusable Skills and agent instructions
 
-[Download the workflow starter kit](downloads/rewarx-mcp-workflow-starter-kit.zip), including six saveable Skills and an agent brief, or inspect the [ad-poster copy-review Skill](skills/rewarx-ad-poster-copy-review/SKILL.md), [print-on-demand mockup Skill](skills/print-on-demand-mockup-brief/SKILL.md), and [agent production brief](workflows/rewarx-agent-production-brief.md). The five Skill files passed structural validation and offline scenario review; these checks do not establish image-generation performance or an end-to-end client integration.
+[Download the workflow starter kit](downloads/rewarx-mcp-workflow-starter-kit.zip), including six saveable Skills and an agent brief, or inspect the [ad-poster copy-review Skill](skills/rewarx-ad-poster-copy-review/SKILL.md), [print-on-demand mockup Skill](skills/print-on-demand-mockup-brief/SKILL.md), and [agent production brief](workflows/rewarx-agent-production-brief.md). All six Skill files passed structural validation and offline scenario review; these checks do not establish image-generation performance or an end-to-end client integration.
 
 The [MCP workflow library](docs/mcp-workflow-library.md) links all published client, tool and seller guides. For the service and connection entry, use [Rewarx MCP](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207).
 
