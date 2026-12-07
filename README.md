@@ -1,4 +1,4 @@
-# Rewarx Studio — product imagery for commerce
+# Rewarx MCP — product imagery for Codex, Claude Code and AI workflows
 
 Rewarx provides browser-based tools for creating and reviewing product imagery. This repository is the public developer and integration entry point. Start with the [official Rewarx website](https://www.rewarx.com/) and the [API access page](https://www.rewarx.com/tools/rewarx-api.html).
 
@@ -37,6 +37,12 @@ Example request after connection:
 > Check my Rewarx account and estimate credits for one product image. Use my supplied product photo, preserve its logo, color and shape, and propose a clean studio brief. Wait for my approval before generation, then return the result for review.
 
 A skill can retain this workflow as reusable instructions; an agent can coordinate its tool calls and review steps. The [MCP page](https://www.rewarx.com/lang/en/rewarx-mcp) is the entry point for current connection details.
+
+### Download reusable Skills and agent instructions
+
+[Download the workflow starter kit](downloads/rewarx-mcp-workflow-starter-kit.zip), or inspect the [ad-poster copy-review Skill](skills/rewarx-ad-poster-copy-review/SKILL.md), [print-on-demand mockup Skill](skills/print-on-demand-mockup-brief/SKILL.md), and [agent production brief](workflows/rewarx-agent-production-brief.md). The Skill files passed structural validation and offline scenario review; these checks do not establish image-generation performance or an end-to-end client integration.
+
+The [MCP workflow library](docs/mcp-workflow-library.md) links all published client, tool and seller guides. For the service and connection entry, use [Rewarx MCP](https://www.rewarx.com/lang/en/rewarx-mcp).
 
 ### Guides for different teams
 
