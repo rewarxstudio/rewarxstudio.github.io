@@ -316,3 +316,116 @@ Create bag product photographs with Rewarx product photography while protecting 
 
 Choose between preserving an existing product photo with AI retouching, recreating the product in a new commercial scene, or removing its background for a reusable cutout. This decision guide compares the actual input contracts of image_edit, product_photography, template_photography, lookalike, and background_removal, then assesses one hypothetical product through all three modes without claiming tested output.
 
+
+## Integration, validation and delivery guides
+
+### [Map MCP Product Images to Adobe Commerce Image Roles](https://www.rewarx.com/blogs/adobe-commerce-mcp-image-role-import)
+
+Use Rewarx product photography outputs in an operator-reviewed Adobe Commerce CSV export that preserves the required base_image, small_image, thumbnail_image, and additional_images role fields. The workflow keeps image production, role decisions, SKU mapping, ordering, and import validation separate so a creative generation is not mistaken for a completed store import.
+
+### [Check Color Profiles Before Delivering AI Product Images](https://www.rewarx.com/blogs/ai-product-images-color-profile-delivery)
+
+A metadata-first workflow for checking product-image color management with Pillow before delivery. The script reports image mode, embedded ICC profile details, and profile-related warnings without modifying pixels or claiming that physical product color is accurate.
+
+### [Antigravity MCP vs Agent Skills for Commerce Workflows](https://www.rewarx.com/blogs/antigravity-mcp-versus-agent-skills-commerce)
+
+Antigravity MCP and Agent Skills solve different parts of a commerce production workflow: MCP connects external executable tools, while a Skill stores reusable instructions for directing those tools. This guide provides a decision map, a poster-copy scenario using a saved Skill with a connected Rewarx MCP server, and a practical responsibility model for commerce teams.
+
+### [Share a Rewarx MCP Configuration with a Claude Code Team](https://www.rewarx.com/blogs/claude-code-team-mcp-configuration-scope)
+
+A practical guide to sharing a Rewarx MCP server in Claude Code using project scope, a committed .mcp.json file, per-user OAuth authorization, and clear separation between project approval and account authorization.
+
+### [Codex MCP Configuration: Project Scope vs User Scope for Commerce Teams](https://www.rewarx.com/blogs/codex-mcp-project-versus-user-configuration)
+
+Configure Rewarx in Codex without exposing OAuth credentials or unintentionally replacing personal MCP settings. The guide compares project and user scopes, provides minimal TOML and CLI examples, and ends with a safe connection and read-only inventory review.
+
+### [Turn a Product CSV into a Validated MCP Request Plan](https://www.rewarx.com/blogs/csv-to-mcp-product-image-request-plan)
+
+A practical offline recipe for converting a five-column product CSV into a validated JSON request plan for Rewarx product photography. The script uses only Python’s standard library, checks duplicate SKUs and output labels, rejects missing or unsafe image URLs, validates supported aspect ratios, and produces tool arguments without making an MCP call.
+
+### [Display MCP Image Results from a Returned URL](https://www.rewarx.com/blogs/display-mcp-image-results-returned-url)
+
+This guide explains how to display a Rewarx image result returned as JSON text containing an output_url. It separates MCP content blocks from host-rendered links, uses the official MCP result model, and provides a safe output adapter pattern for user-selected, allowlisted HTTPS URLs. A completed public demo receipt is included as evidence, but it is not an MCP-native image preview guarantee.
+
+### [Before Sharing an MCP-Generated Product Image URL](https://www.rewarx.com/blogs/mcp-generated-image-url-sharing-checklist)
+
+A practical checklist for reviewing an MCP-generated product image URL before sending it to a client, publishing it, or storing it in a shared asset record. The workflow separates source-photo rights from generated-asset approval, verifies the delivered file and visible content, checks metadata and exposure, and records the URL without placing account secrets in the asset file.
+
+### [Redact MCP Image Workflow Logs Without Losing Useful Evidence](https://www.rewarx.com/blogs/mcp-image-workflow-log-redaction)
+
+A concrete logging design for MCP image workflows that removes authorization data, image payloads, and customer text while retaining an operation ID, tool name, parameter shape, artifact hash, and result status. Includes a fictional before-and-after record, a portable export filter, and review fixtures for regression testing.
+
+### [Keep Product Copy Separate from MCP Agent Instructions](https://www.rewarx.com/blogs/mcp-product-copy-prompt-injection-boundary)
+
+A practical boundary design for commerce agents that use Rewarx ad_poster: treat catalog descriptions, OCR, and reference captions as untrusted data, extract only explicitly approved facts, and pass only controlled copy to the tool. Includes a benign fixture, validation checklist, and a complete agent policy.
+
+### [Product Mockup Images vs Editable 3D Models in an MCP Workflow](https://www.rewarx.com/blogs/mcp-product-mockups-versus-editable-3d-models)
+
+A practical commissioning guide for deciding whether an MCP workflow needs rendered product mockups or editable 3D assets. It explains the Rewarx mockup image contract, the supplied-artwork-plus-blank workflow, and the limits of perspective images when a client actually needs a mesh, CAD file, Blender project, or dimensionally validated prototype.
+
+### [Audit an Image MCP Tool Inventory Before Generating Anything](https://www.rewarx.com/blogs/mcp-tool-inventory-read-only-smoke-check)
+
+Build a static inventory of Rewarx MCP tools before running any image-generation task. The audit separates tool definitions from executable permission, classifies read-only and output-producing tools, records required inputs and output units, and uses a small JSON artifact that teams can review without depending on an undocumented discovery command.
+
+### [Prepare MCP Images for Google Merchant Center AI Metadata Review](https://www.rewarx.com/blogs/merchant-center-ai-image-metadata-mcp)
+
+A practical workflow for preparing Rewarx-generated product images for Google Merchant Center review, covering image-link roles, AI-origin metadata inspection, output verification, and a human review handoff without claiming automatic approval.
+
+### [Build an Offline Dry Run for MCP Image Requests](https://www.rewarx.com/blogs/offline-mcp-image-dry-run-manifest)
+
+Use a local JSON manifest to validate planned Rewarx product_photography calls before any account-authenticated or paid operation. The artifact checks required image inputs, supported argument names, enum constraints, and the image_url/image_base64 source contract, then emits an audit report that separates schema acceptance from reachability and account validation.
+
+### [Prepare Product Images for a Pinterest Catalog Handoff](https://www.rewarx.com/blogs/pinterest-catalog-image-mcp-handoff)
+
+Use Rewarx product photography to prepare approved product images, then map them into a human-reviewed Pinterest catalog handoff with image_link, factual product data, and landing-page URLs. This workflow prepares assets only; it does not publish Pins or import a catalog.
+
+### [Port a Commerce Skill Between Codex, Claude Code and Antigravity](https://www.rewarx.com/blogs/portable-commerce-skills-codex-claude-antigravity)
+
+A practical guide to separating portable SKILL.md instructions from host-specific discovery paths, MCP registration, authentication, and permissions when moving a Rewarx commerce workflow between Codex, Claude Code, and Antigravity.
+
+### [Test an MCP Tool Router with Commerce Input Fixtures](https://www.rewarx.com/blogs/product-image-mcp-tool-selection-test-fixtures)
+
+Build an offline acceptance harness that routes artwork, product photography, and retouching fixtures to the correct Rewarx MCP tool without making generation calls. The fixture includes machine-readable expectations for tool names, required fields, and missing-input behavior, plus runnable Python and JSON examples.
+
+### [Remote MCP OAuth: Check the Endpoint, Not the Documentation URL](https://www.rewarx.com/blogs/remote-mcp-oauth-endpoint-versus-docs-url)
+
+Use this diagnostic to separate a Rewarx documentation URL from the real remote MCP endpoint, interpret an expected 401 OAuth challenge, and locate protected-resource metadata before attempting a paid product-photography call. The worked read-only workflow checks account access first, then verifies authorization and tool availability without exposing tokens or callback URLs.
+
+### [Shopify MCP vs Image Generation MCP: Two Different Commerce Jobs](https://www.rewarx.com/blogs/shopify-mcp-versus-image-generation-mcp)
+
+Shopify Storefront MCP and a Rewarx image-generation MCP solve different problems: one provides commerce data and cart-oriented capabilities, while the other creates product visuals from supplied images. This guide explains how to inspect server capabilities, route each request correctly, authorize store operations separately, and design a reliable commerce-to-image workflow without assuming that a server name guarantees a particular tool.
+
+### [Shopify Product CSV Image Handoff from MCP Outputs](https://www.rewarx.com/blogs/shopify-product-csv-image-handoff-mcp)
+
+Use Rewarx product photography outputs to prepare an image handoff for an existing Shopify Product CSV without importing into the store, replacing unrelated columns, or guessing CSV headers. The workflow separates image generation, URL hosting, row matching, position assignment, and CSV validation.
+
+### [Streamable HTTP or SSE: Diagnose an MCP Transport Mismatch](https://www.rewarx.com/blogs/streamable-http-sse-mcp-transport-diagnostics)
+
+A practical protocol-level guide for selecting and diagnosing MCP transports. It explains why a remote HTTPS endpoint cannot be treated as a local stdio executable, how to verify whether a client and server truly support Streamable HTTP versus legacy SSE, and how to record hostname, path, authentication challenge, and discovery results without claiming an unauthenticated RPC success.
+
+### [Validate Transparent Product PNGs with an Alpha-Channel Check](https://www.rewarx.com/blogs/transparent-product-png-alpha-check)
+
+A practical, read-only workflow for checking whether a PNG contains usable transparency: inspect the format and alpha extrema, distinguish partial transparency from a fully opaque RGBA image, and review cut-out edges against light and dark backgrounds before accepting the asset.
+
+### [VS Code MCP Workspace Trust and Tool Approval for Rewarx](https://www.rewarx.com/blogs/vscode-mcp-workspace-trust-tool-approval)
+
+A practical administrator review card for adding the Rewarx remote HTTP MCP server in native VS Code, distinguishing workspace configuration trust from individual tool-call approval, and confirming the available Rewarx tool before image production.
+
+### [Map MCP Images to WooCommerce Product Variations Safely](https://www.rewarx.com/blogs/woocommerce-variable-product-image-mcp-mapping)
+
+A practical handoff workflow for mapping Rewarx-generated product images to WooCommerce variable products, with exact parent-attribute and variation fixtures that prevent images from being assigned to the wrong SKU.
+
+## Localized guides
+
+- [Rewarx MCP 产品摄影工作流指南](https://www.rewarx.com/lang/zh/mcp-product-photography-workflow) (zh)
+- [AIアシスタント向け Rewarx MCP 商品撮影ワークフローガイド](https://www.rewarx.com/lang/ja/mcp-product-photography-workflow) (ja)
+- [Rewarx MCP: Workflow für Produktfotografie](https://www.rewarx.com/lang/de/mcp-product-photography-workflow) (de)
+- [Flujo de fotografía de producto con Rewarx MCP para asistentes de IA](https://www.rewarx.com/lang/es/mcp-product-photography-workflow) (es)
+- [使用 Rewarx MCP 和获批文案创建产品广告海报](https://www.rewarx.com/lang/zh/mcp-ad-poster-approved-copy) (zh)
+- [Rewarx MCPで承認済みコピーの商品広告ポスターを作成する方法](https://www.rewarx.com/lang/ja/mcp-ad-poster-approved-copy) (ja)
+- [Produktanzeigen mit Rewarx MCP und freigegebenem Copy erstellen](https://www.rewarx.com/lang/de/mcp-ad-poster-approved-copy) (de)
+- [Crea carteles publicitarios de producto con Rewarx MCP y copy aprobado](https://www.rewarx.com/lang/es/mcp-ad-poster-approved-copy) (es)
+- [MCP 与 REST API：商品图片工作流如何选择](https://www.rewarx.com/lang/zh/mcp-versus-rest-api-workflow) (zh)
+- [商品画像ワークフローのMCPとREST APIの比較](https://www.rewarx.com/lang/ja/mcp-versus-rest-api-workflow) (ja)
+- [MCP vs. REST-API für Produktbild-Workflows](https://www.rewarx.com/lang/de/mcp-versus-rest-api-workflow) (de)
+- [MCP frente a REST API para flujos de imágenes de producto](https://www.rewarx.com/lang/es/mcp-versus-rest-api-workflow) (es)
