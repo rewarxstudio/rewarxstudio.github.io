@@ -1,0 +1,13 @@
+{
+  "operation_id": "op_0123456789abcdef",
+  "tool_name": "rewarx_product_photography",
+  "result_status": "done",
+  "artifact_hash": {
+    "algorithm": "sha256",
+    "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "parameter_shape": {
+    "image_url": "string",
+    "prompt": "string"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "portable_tool": "rewarx_mockup",
+  "arguments": {
+    "image_base64": "[Reconstruct from ../assets/original-artwork.png; omitted here to avoid embedding a large base64 string]",
+    "template_image_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/White_Ceramic_Cup_%2828217866307%29.jpg",
+    "mockup_mode": "image",
+    "image_placement": "Place the supplied DEMO artwork on the visible outer front of the white ceramic mug in the foreground. Preserve exact DEMO lettering; no extra words. This is a concept print preview, not proof of a manufactured item.",
+    "angles": [
+      "front"
+    ],
+    "aspect_ratio": "4:3",
+    "resolution": "1K",
+    "auto_bg": true,
+    "add_model": false,
+    "idempotency_key": "rewarx-mcp-growth-v4-demo-mockup"
+  },
+  "base64_note": "For mockup, encode the supplied original artwork PNG to image_base64. This documented JSON is a receipt, not an auto-executing request."
+}

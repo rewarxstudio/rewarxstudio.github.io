@@ -1,0 +1,17 @@
+{
+  "mode": "offline_plan_only",
+  "jobs": [
+    {
+      "source_sku": "DEMO-01",
+      "output_label": "demo_mug",
+      "tool": "rewarx_product_photography",
+      "arguments": {
+        "image_url": "https://example.invalid/mug.jpg",
+        "prompt": "Preserve the supplied mug, including its green marks",
+        "aspect_ratio": "3:4",
+        "idempotency_key": "rw4-2aeac18afe165a0c2bbfb96d"
+      }
+    }
+  ],
+  "network_calls": 0
+}

@@ -1,0 +1,21 @@
+{
+  "portable_tool": "rewarx_ad_poster",
+  "arguments": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mug_image.jpg",
+    "headline": "A Fresh Perspective",
+    "subline": "MCP workflow demonstration",
+    "cta": "Explore Rewarx MCP",
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "quantity": 1,
+    "selected_schemes": [
+      {
+        "name": "Controlled demonstration",
+        "visualPrompt": "Clean restrained product poster with the supplied mug as the only product. Preserve the actual handle, pouring lip and green markings. Light cream background, legible dark typography, no price, no benefits, no endorsements.",
+        "typographyLogic": "Render the headline, subline and CTA exactly as supplied; keep all text outside the product silhouette."
+      }
+    ],
+    "idempotency_key": "rewarx-mcp-growth-v4-demo-ad-poster"
+  },
+  "base64_note": "For mockup, encode the supplied original artwork PNG to image_base64. This documented JSON is a receipt, not an auto-executing request."
+}

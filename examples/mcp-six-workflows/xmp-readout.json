@@ -1,0 +1,57 @@
+{
+  "scope": "Embedded XMP only; no complete IPTC/C2PA compliance or Merchant Center approval claimed. Actual immutable outputs; Pillow with defusedxml0.7.1.",
+  "rows": [
+    {
+      "case": "ad-poster",
+      "image_sha256": "42cd7a36dceb482939db6ffc6f304c53cc318e8c8216518b1ef5f1591af397bb",
+      "state": "present",
+      "observed_DigitalSourceType": [
+        "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+      ],
+      "warnings": []
+    },
+    {
+      "case": "group-shot",
+      "image_sha256": "5b717f8cf092e80172232df432e8e8f3e4e9e040d8a05ab31fffabfd2e7c29c4",
+      "state": "present",
+      "observed_DigitalSourceType": [
+        "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+      ],
+      "warnings": []
+    },
+    {
+      "case": "listing-hero",
+      "image_sha256": "1c361c375d21a80d777578f3a000a7410939f9167674c0136a68a459b470d5f8",
+      "state": "missing_in_readable_XMP",
+      "observed_DigitalSourceType": [],
+      "warnings": []
+    },
+    {
+      "case": "mockup",
+      "image_sha256": "a3fbc8874680a353c0a4fb6c3bfcc739e8a30abeaa25297ca94d0f6c638d3801",
+      "state": "present",
+      "observed_DigitalSourceType": [
+        "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+      ],
+      "warnings": []
+    },
+    {
+      "case": "model-photography",
+      "image_sha256": "fad3471b3b3ee0299fd7a4ba2b645a48c53e8d83465a7773cbdd82a85a19f7d7",
+      "state": "present",
+      "observed_DigitalSourceType": [
+        "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+      ],
+      "warnings": []
+    },
+    {
+      "case": "product-photography",
+      "image_sha256": "d95d51aac2c1fceb72d730c0de6f716a13f9f7f110047f431ea045903a527c36",
+      "state": "present",
+      "observed_DigitalSourceType": [
+        "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+      ],
+      "warnings": []
+    }
+  ]
+}

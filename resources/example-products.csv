@@ -1,0 +1,2 @@
+source_sku,image_url,prompt,ratio,output_label
+DEMO-01,https://example.invalid/mug.jpg,"Preserve the supplied mug, including its green marks",3:4,demo_mug

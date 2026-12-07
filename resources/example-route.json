@@ -1,0 +1,7 @@
+{
+  "intent": "scene",
+  "assets": {
+    "product_url": "https://example.invalid/product.jpg",
+    "scene_url": "https://example.invalid/scene.jpg"
+  }
+}

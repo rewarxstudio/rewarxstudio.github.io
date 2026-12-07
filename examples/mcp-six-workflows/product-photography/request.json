@@ -1,0 +1,17 @@
+{
+  "portable_tool": "rewarx_product_photography",
+  "arguments": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mug_image.jpg",
+    "prompt": "A controlled demonstration using this actual pale translucent mug with green stripes, pouring lip and green handle. Keep the same visible surfaces, markings, proportions and visible wear. Simple light studio background, no extra products, no invented logo, no claims. Do not invent a back view.",
+    "aesthetic": "studio-pro",
+    "angle": "front",
+    "bg_id": "white",
+    "lighting": "studio",
+    "atmosphere": "clean",
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "auto_props": false,
+    "idempotency_key": "rewarx-mcp-growth-v4-demo-product-photography"
+  },
+  "base64_note": "For mockup, encode the supplied original artwork PNG to image_base64. This documented JSON is a receipt, not an auto-executing request."
+}

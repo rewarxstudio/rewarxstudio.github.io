@@ -2,6 +2,12 @@
 
 Start with [Rewarx MCP, Skill and Agent workflows](https://www.rewarx.com/lang/en/rewarx-mcp?utm_source=github&utm_medium=referral&utm_campaign=rewarx_mcp_workflows_20261207). Remote MCP endpoint: `https://www.rewarx.com/mcp`.
 
+## Offline tools and additional actual demonstrations
+
+- [Download the offline preflight kit](../downloads/rewarx-mcp-preflight-tools.zip) — CSV planning, bounded validation, log projection, routing, image metadata/alpha inspection and link-view adapter.
+- [Source and usage notes](../resources/README.md)
+- [Six actual MCP workflow tests](../examples/mcp-six-workflows/README.md) — original inputs, arguments, unmodified outputs, actual credits and candid failed checks.
+
 ## Actual MCP execution example
 
 - [Background-removal demonstration: original, arguments and actual output](mcp-cutout-demonstration) — one real job with a CC0 input and a candid review of changed details.
@@ -13,7 +19,7 @@ Start with [Rewarx MCP, Skill and Agent workflows](https://www.rewarx.com/lang/e
 - [Print-on-demand mockup Skill](../skills/print-on-demand-mockup-brief/SKILL.md)
 - [Agent production brief](../workflows/rewarx-agent-production-brief.md)
 
-For a compatible Codex installation, place an extracted skill folder in your configured skills directory (normally `~/.codex/skills/`), preserving any existing customized folder. Other clients have their own skill-loading conventions. The files do not install a server, authorize an account or generate images by themselves.
+For a compatible Codex installation, place an extracted skill folder in your configured skills directory (currently project `.agents/skills/` or user `~/.agents/skills/` as documented by Codex), preserving any existing customized folder. Other clients have their own skill-loading conventions. The files do not install a server, authorize an account or generate images by themselves.
 
 - [multilingual listing image copy](../skills/multilingual-listing-image-copy/SKILL.md)
 - [jewelry detail guard](../skills/jewelry-detail-guard/SKILL.md)

@@ -1,0 +1,23 @@
+{
+  "green-mug": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mug_image.jpg",
+    "license": "CC0-1.0",
+    "author": "Mohanraj55",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Mug_image.jpg",
+    "reused_existing_local_source": true,
+    "sha256": "f46f6bc74eb235b489bcd75430f31f66a7ff4a84a87ed239f9bc8aa47b163a5f"
+  },
+  "white-cup": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/White_Ceramic_Cup_%2828217866307%29.jpg",
+    "license": "CC0-1.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:White_Ceramic_Cup_(28217866307).jpg",
+    "note": "Commons description has reviewed historicalPexels CC0 declaration; publicsource attribution retained without resolving inconsistent creator structuredmetadata",
+    "sha256": "5d7870f78a72b0757b4e2400b1dbbce7ad754ea2c1cab7c5c3982b0a2cc03600"
+  },
+  "original-artwork": {
+    "license": "Original project demonstration artwork",
+    "author": "Rewarx demonstration fixture",
+    "physical_product_claim": false,
+    "sha256": "dccaf4bc9df93bd129adccfa3760cda70208e3a756d575f2f4833e8108da5b9d"
+  }
+}

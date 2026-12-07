@@ -1,0 +1,15 @@
+{
+  "portable_tool": "rewarx_model_photography",
+  "arguments": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mug_image.jpg",
+    "scheme": {
+      "name": "Synthetic adult model demonstration",
+      "visualPrompt": "A clearly synthetic commercial lifestyle demonstration of a generic adult model gently holding the supplied pale mug with green stripes and green handle. Keep the entire mug visible, preserve its pouring lip, shape and green markings. Natural hand geometry, bright neutral studio, no claim of true physical scale or a real endorsement."
+    },
+    "aspect_ratio": "3:4",
+    "resolution": "1K",
+    "shot_type": "half-body",
+    "idempotency_key": "rewarx-mcp-growth-v4-demo-model-photography"
+  },
+  "base64_note": "For mockup, encode the supplied original artwork PNG to image_base64. This documented JSON is a receipt, not an auto-executing request."
+}

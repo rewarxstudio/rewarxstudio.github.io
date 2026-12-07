@@ -1,0 +1,10 @@
+{
+  "state": "planned",
+  "tool": "rewarx_template_photography",
+  "arguments": {
+    "image_url": "https://example.invalid/product.jpg",
+    "template_image_url": "https://example.invalid/scene.jpg",
+    "idempotency_key": "rw4-38794a1a57b424228d454344"
+  },
+  "network_calls": 0
+}

@@ -1,0 +1,47 @@
+{
+  "portable_tool": "rewarx_ecommerce_detail",
+  "arguments": {
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Mug_image.jpg",
+    "platform": "Custom Independent Site",
+    "country": "United States of America",
+    "language": "English",
+    "steps": [
+      1
+    ],
+    "metadata": {
+      "identity": {
+        "name": "Green-marked mug demonstration",
+        "category": "Demonstration image fixture",
+        "sku": "DEMO-MUG-01",
+        "materials": "Material not independently verified"
+      },
+      "marketing": {
+        "usps": [],
+        "painPoints": [],
+        "targetAudience": "Viewers of a controlled image-generation demonstration",
+        "tone": "Factual"
+      },
+      "technical": {
+        "packageContents": [
+          "one illustrated mug reference"
+        ],
+        "dimensions": "unknown",
+        "capacity": "unknown"
+      },
+      "destination": {
+        "country": "United States of America",
+        "platform": "Custom Independent Site"
+      }
+    },
+    "theme": {
+      "name": "Controlled neutral hero",
+      "prompt": "Show the supplied mug as a clean neutral demonstration hero. Preserve visible green stripes, handle and pouring lip. No volume, material certification, safety, brand, price, performance or manufacturing claims."
+    },
+    "copywriting_hook": "Green-marked mug demonstration",
+    "additional_requirements": "Render only step1. No invented specifications, packaging, accessories, capacity or physical scale. This is an experiment, not a listing for an actual item for sale.",
+    "resolution": "1K",
+    "aspect_ratio": "1:1",
+    "idempotency_key": "rewarx-mcp-growth-v4-demo-listing-hero"
+  },
+  "base64_note": "For mockup, encode the supplied original artwork PNG to image_base64. This documented JSON is a receipt, not an auto-executing request."
+}
