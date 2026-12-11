@@ -1,0 +1,32 @@
+# Rewarx Studio — Official Developer & MCP GitHub Portal
+
+> Public developer hub, reusable Skills, agent briefs, and live MCP workflow demonstrations for Rewarx Studio (https://www.rewarx.com), an AI product photography and virtual studio platform for e-commerce merchants and coding agents.
+
+## Canonical Platform & MCP Endpoints
+
+- **Official Website**: https://www.rewarx.com/
+- **Rewarx MCP Hub (107+ Guides)**: https://www.rewarx.com/lang/en/rewarx-mcp
+- **Remote MCP Endpoint**: https://www.rewarx.com/mcp (Streamable HTTP, OAuth 2.1)
+- **Official MCP Registry**: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.rewarxstudio%2Frewarx/versions/1.0.0
+- **Primary LLM Reference**: https://www.rewarx.com/llms.txt
+- **Extended LLM Reference**: https://www.rewarx.com/llms-full.txt
+
+## Commercial Studio Tools on rewarx.com
+
+- [AI Photography Studio](https://www.rewarx.com/tools/photography-studio.html)
+- [AI Background Remover](https://www.rewarx.com/tools/ai-background-remover.html)
+- [AI Model Studio](https://www.rewarx.com/tools/model-studio.html)
+- [Ghost Mannequin Studio](https://www.rewarx.com/tools/ghost-mannequin.html)
+- [AI Virtual Model Try-On](https://www.rewarx.com/tools/virtual-model-try-on.html)
+- [Mockup Generator](https://www.rewarx.com/tools/mockup-generator.html)
+- [Shopify AI Toolkit](https://www.rewarx.com/tools/shopify-ai-toolkit.html)
+- [Commercial Ad Poster](https://www.rewarx.com/tools/commercial-ad-poster.html)
+- [Rewarx Merchant API](https://www.rewarx.com/tools/rewarx-api.html)
+
+## Public Demos, Skills & Docs on This Portal
+
+- [Six Live MCP Workflow Demonstrations](https://rewarxstudio.github.io/examples/mcp-six-workflows/)
+- [MCP Workflow Library](https://rewarxstudio.github.io/docs/mcp-workflow-library.html)
+- [API Quickstart](https://rewarxstudio.github.io/docs/api-quickstart.html)
+- [Agent Production Brief](https://rewarxstudio.github.io/workflows/rewarx-agent-production-brief.html)
+- [2027 Ecommerce Product Image SEO Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)

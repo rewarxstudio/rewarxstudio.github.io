@@ -7,7 +7,13 @@ Rewarx provides browser-based tools for creating and reviewing product imagery. 
 - [Product photography studio](https://www.rewarx.com/tools/photography-studio.html)
 - [Background removal](https://www.rewarx.com/tools/ai-background-remover.html)
 - [Model studio](https://www.rewarx.com/tools/model-studio.html)
+- [Ghost mannequin studio](https://www.rewarx.com/tools/ghost-mannequin.html)
+- [Virtual model try-on](https://www.rewarx.com/tools/virtual-model-try-on.html)
 - [Mockup generator](https://www.rewarx.com/tools/mockup-generator.html)
+- [Shopify AI toolkit](https://www.rewarx.com/tools/shopify-ai-toolkit.html)
+- [Commercial ad poster](https://www.rewarx.com/tools/commercial-ad-poster.html)
+- [Ecommerce Product Image SEO 2027 Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)
+- [Rewarx MCP Hub](https://www.rewarx.com/lang/en/rewarx-mcp) · [LLM Full Reference](https://www.rewarx.com/llms-full.txt)
 
 Check the output against your actual product, store requirements, and usage rights before publishing it. Generated imagery alone does not establish marketplace compliance.
 
