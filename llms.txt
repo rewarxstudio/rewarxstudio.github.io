@@ -30,3 +30,10 @@
 - [API Quickstart](https://rewarxstudio.github.io/docs/api-quickstart.html)
 - [Agent Production Brief](https://rewarxstudio.github.io/workflows/rewarx-agent-production-brief.html)
 - [2027 Ecommerce Product Image SEO Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)
+
+## Platform Comparisons on rewarx.com
+
+- [Rewarx Studio vs Alternatives](https://www.rewarx.com/lang/en/rewarx-studio-alternatives)
+- [Photoroom Alternative for E-Commerce](https://www.rewarx.com/lang/en/photoroom-alternative-ecommerce)
+- [Flair.ai Alternative for E-Commerce](https://www.rewarx.com/lang/en/flair-ai-alternative-ecommerce)
+- [Pebblely & Claid.ai Alternative](https://www.rewarx.com/lang/en/pebblely-claid-alternative-ecommerce)
