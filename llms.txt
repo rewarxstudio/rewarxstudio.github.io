@@ -87,3 +87,19 @@
 - **OpenClaw E-Commerce Visual Skill**: https://www.rewarx.com/lang/en/openclaw-ecommerce-product-photography-skill
 - **Multilingual Skills Hub**: [DE](https://www.rewarx.com/lang/de/rewarx-agent-skills) | [FR](https://www.rewarx.com/lang/fr/rewarx-agent-skills) | [ES](https://www.rewarx.com/lang/es/rewarx-agent-skills) | [JA](https://www.rewarx.com/lang/ja/rewarx-agent-skills) | [NL](https://www.rewarx.com/lang/nl/rewarx-agent-skills) | [IT](https://www.rewarx.com/lang/it/rewarx-agent-skills) | [PT](https://www.rewarx.com/lang/pt/rewarx-agent-skills) | [KO](https://www.rewarx.com/lang/ko/rewarx-agent-skills)
 - **Installable SKILL.md Catalog (12 Skills)**: `npx skills add rewarxstudio/rewarxstudio.github.io`
+
+## 20-Language Global Matrix (560 Commercial & Agent Skill Landing Pages)
+
+- **All 20 Official Locales**: `en`, `de`, `fr`, `es`, `nl`, `it`, `pt`, `zh`, `tw`, `pl`, `sv`, `da`, `no`, `fi`, `cs`, `ro`, `tr`, `ja`, `ko`, `ar`
+- **Additional Agent & Automation Hubs (EN + 19 Locales)**:
+  - [Windsurf, GitHub Copilot & Cline Skill](https://www.rewarx.com/lang/en/windsurf-copilot-cline-ecommerce-skill)
+  - [n8n, Make & Zapier Product Photography Automation](https://www.rewarx.com/lang/en/n8n-make-zapier-ai-product-photography)
+  - [AI Product Photography Skill (4K Studio)](https://www.rewarx.com/lang/en/ai-product-photography-skill)
+  - [AI Background Remover for E-Commerce (#FFFFFF)](https://www.rewarx.com/lang/en/ai-background-remover-for-ecommerce)
+  - [AI Fashion Model Generator & Flat-Lay to On-Model](https://www.rewarx.com/lang/en/ai-fashion-model-generator-ecommerce)
+  - [AI E-Commerce Ad Poster Maker](https://www.rewarx.com/lang/en/ai-ecommerce-ad-poster-maker)
+  - [AI Product Photography for TikTok Shop](https://www.rewarx.com/lang/en/ai-product-photography-for-tiktok-shop)
+  - [AI Product Photography for eBay, Walmart & WooCommerce](https://www.rewarx.com/lang/en/ai-product-photography-for-ebay-walmart-woocommerce)
+  - [AI Shoes, Furniture & Electronics Photography](https://www.rewarx.com/lang/en/ai-shoes-furniture-electronics-product-photography)
+  - [Free AI Product Photography Generator, API & MCP](https://www.rewarx.com/lang/en/free-ai-product-photography-generator-api)
+- **Additional Regional Hubs**: [ZH](https://www.rewarx.com/lang/zh/rewarx-agent-skills) | [TW](https://www.rewarx.com/lang/tw/rewarx-agent-skills) | [PL](https://www.rewarx.com/lang/pl/rewarx-agent-skills) | [SV](https://www.rewarx.com/lang/sv/rewarx-agent-skills) | [DA](https://www.rewarx.com/lang/da/rewarx-agent-skills) | [NO](https://www.rewarx.com/lang/no/rewarx-agent-skills) | [FI](https://www.rewarx.com/lang/fi/rewarx-agent-skills) | [CS](https://www.rewarx.com/lang/cs/rewarx-agent-skills) | [RO](https://www.rewarx.com/lang/ro/rewarx-agent-skills) | [TR](https://www.rewarx.com/lang/tr/rewarx-agent-skills) | [AR](https://www.rewarx.com/lang/ar/rewarx-agent-skills)
