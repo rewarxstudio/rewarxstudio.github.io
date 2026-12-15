@@ -77,3 +77,13 @@
 - AI Ghost Mannequin: [NL](https://www.rewarx.com/lang/nl/ai-ghost-mannequin-apparel-photography) | [IT](https://www.rewarx.com/lang/it/ai-ghost-mannequin-apparel-photography) | [PT](https://www.rewarx.com/lang/pt/ai-ghost-mannequin-apparel-photography) | [KO](https://www.rewarx.com/lang/ko/ai-ghost-mannequin-apparel-photography)
 - AI Virtual Try-On Apparel: [NL](https://www.rewarx.com/lang/nl/ai-virtual-try-on-apparel-ecommerce) | [IT](https://www.rewarx.com/lang/it/ai-virtual-try-on-apparel-ecommerce) | [PT](https://www.rewarx.com/lang/pt/ai-virtual-try-on-apparel-ecommerce) | [KO](https://www.rewarx.com/lang/ko/ai-virtual-try-on-apparel-ecommerce)
 - AI Jewelry & Cosmetics: [NL Jewelry](https://www.rewarx.com/lang/nl/ai-jewelry-product-photography-studio) | [IT Jewelry](https://www.rewarx.com/lang/it/ai-jewelry-product-photography-studio) | [PT Beauty](https://www.rewarx.com/lang/pt/ai-cosmetics-beauty-product-photography) | [KO Beauty](https://www.rewarx.com/lang/ko/ai-cosmetics-beauty-product-photography)
+
+## Official Rewarx AI Agent Skills (`npx skills add rewarxstudio/rewarxstudio.github.io`)
+
+- **Rewarx Agent Skills Hub (EN)**: https://www.rewarx.com/lang/en/rewarx-agent-skills
+- **Claude Code Product Photography Skill**: https://www.rewarx.com/lang/en/claude-code-ecommerce-product-photography-skill
+- **Cursor & Codex Product Photography Skill**: https://www.rewarx.com/lang/en/cursor-codex-product-photography-skill
+- **Antigravity & Gemini CLI Skill**: https://www.rewarx.com/lang/en/antigravity-gemini-cli-product-photography-skill
+- **OpenClaw E-Commerce Visual Skill**: https://www.rewarx.com/lang/en/openclaw-ecommerce-product-photography-skill
+- **Multilingual Skills Hub**: [DE](https://www.rewarx.com/lang/de/rewarx-agent-skills) | [FR](https://www.rewarx.com/lang/fr/rewarx-agent-skills) | [ES](https://www.rewarx.com/lang/es/rewarx-agent-skills) | [JA](https://www.rewarx.com/lang/ja/rewarx-agent-skills) | [NL](https://www.rewarx.com/lang/nl/rewarx-agent-skills) | [IT](https://www.rewarx.com/lang/it/rewarx-agent-skills) | [PT](https://www.rewarx.com/lang/pt/rewarx-agent-skills) | [KO](https://www.rewarx.com/lang/ko/rewarx-agent-skills)
+- **Installable SKILL.md Catalog (12 Skills)**: `npx skills add rewarxstudio/rewarxstudio.github.io`

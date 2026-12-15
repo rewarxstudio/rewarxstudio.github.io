@@ -2,6 +2,43 @@
 
 Rewarx provides browser-based tools for creating and reviewing product imagery. This repository is the public developer and integration entry point. Start with the [official Rewarx website](https://www.rewarx.com/) and the [API access page](https://www.rewarx.com/tools/rewarx-api.html).
 
+## Quick Install: 12 Official Rewarx AI Agent Skills (`npx skills add`)
+
+Install all 12 production-grade e-commerce visual production Skills directly into **Claude Code, Codex, Cursor, Antigravity, Gemini CLI, Windsurf, or OpenClaw** with one command:
+
+```bash
+npx skills add rewarxstudio/rewarxstudio.github.io
+```
+
+Or install a single Skill:
+
+```bash
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-product-photography
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-amazon-white-background
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-shopify-catalog-visuals
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-ghost-mannequin-apparel
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-virtual-model-try-on
+npx skills add rewarxstudio/rewarxstudio.github.io --skill rewarx-packaging-mockup-studio
+```
+
+Full interactive Skills Hub & setup guides (9 languages): **[https://www.rewarx.com/lang/en/rewarx-agent-skills](https://www.rewarx.com/lang/en/rewarx-agent-skills)**
+
+| Skill | Primary Use Case | Real Rewarx MCP Tools |
+|---|---|---|
+| [`rewarx-product-photography`](skills/rewarx-product-photography/SKILL.md) | 4K studio hero shots, packshots & lifestyle scenes | `rewarx_product_photography`, `rewarx_template_photography`, `rewarx_product_visual_x` |
+| [`rewarx-amazon-white-background`](skills/rewarx-amazon-white-background/SKILL.md) | Pure `#FFFFFF` Amazon / Bol / Coupang main images | `rewarx_background_removal`, `rewarx_ecommerce_detail` |
+| [`rewarx-shopify-catalog-visuals`](skills/rewarx-shopify-catalog-visuals/SKILL.md) | Multi-SKU Shopify collection grid standardization | `rewarx_product_photography`, `rewarx_background_removal`, `rewarx_group_shot` |
+| [`rewarx-ghost-mannequin-apparel`](skills/rewarx-ghost-mannequin-apparel/SKILL.md) | 3D invisible mannequin apparel catalog photography | `rewarx_ghost_mannequin` |
+| [`rewarx-virtual-model-try-on`](skills/rewarx-virtual-model-try-on/SKILL.md) | On-model fashion lookbooks & virtual try-on | `rewarx_ai_try_on`, `rewarx_model_photography` |
+| [`rewarx-packaging-mockup-studio`](skills/rewarx-packaging-mockup-studio/SKILL.md) | Cosmetics bottles, boxes, pouches & POD mockups | `rewarx_mockup`, `rewarx_lookalike` |
+| [`rewarx-ad-poster-copy-review`](skills/rewarx-ad-poster-copy-review/SKILL.md) | Verbatim copy-checked commercial ad posters | `rewarx_ad_poster`, `rewarx_estimate_cost` |
+| [`jewelry-detail-guard`](skills/jewelry-detail-guard/SKILL.md) | Macro jewelry & luxury reflection fidelity checks | `rewarx_product_photography`, `rewarx_image_edit` |
+| [`print-on-demand-mockup-brief`](skills/print-on-demand-mockup-brief/SKILL.md) | Structured POD merchandising mockup brief | `rewarx_mockup` |
+| [`multilingual-listing-image-copy`](skills/multilingual-listing-image-copy/SKILL.md) | Localized listing image copy & compliance workflow | `rewarx_ad_poster`, `rewarx_ecommerce_detail` |
+| [`agency-client-asset-manifest`](skills/agency-client-asset-manifest/SKILL.md) | Auditable multi-client agency SKU asset manifest | `rewarx_group_shot`, `rewarx_list_jobs` |
+| [`prioritize-product-launch-images`](skills/prioritize-product-launch-images/SKILL.md) | Weighted product launch visual priority planner | `rewarx_product_photography`, `rewarx_estimate_cost` |
+
+
 ## Product workflows
 
 - [Product photography studio](https://www.rewarx.com/tools/photography-studio.html)
