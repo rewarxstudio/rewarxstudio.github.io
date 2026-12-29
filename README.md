@@ -52,7 +52,7 @@ Full interactive Skills Hub & setup guides (9 languages): **[https://www.rewarx.
 - [Ecommerce Product Image SEO 2027 Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)
 - [Rewarx MCP Hub](https://www.rewarx.com/lang/en/rewarx-mcp) · [LLM Full Reference](https://www.rewarx.com/llms-full.txt)
 
-## 35 Free Browser E-Commerce Visual Tools & Calculators (20 Languages)
+## 38 Free Browser E-Commerce Visual Tools & Calculators (20 Languages)
 
 100% client-side, zero-login browser utilities for Amazon FBA, Shopify, TikTok Shop, Zalando, Otto, Allegro, Bol.com, Temu, Etsy, and global DTC operators — full catalog in **[20 official languages](https://www.rewarx.com/lang/en/free-ecommerce-tools)** (see [complete 35-tool index](resources/free-35-ecommerce-tools.md)):
 
@@ -123,3 +123,10 @@ If a developer guide or product link is incorrect, open a GitHub issue with the 
 [See a real cutout request, licensed original and returned image](docs/mcp-cutout-demonstration.md). Includes observed limitations rather than a product-accuracy guarantee.
 
 [Prioritize missing launch images with a reusable Skill](skills/prioritize-product-launch-images/SKILL.md): explicit weights, reference gaps, readiness and planning-only control.
+
+### Latest 2027 Flagship Interactive Releases & Feeds (Dec 29, 2026)
+- [0–100 Product Photo Visual Audit Grader (HTML5 Canvas)](https://www.rewarx.com/lang/en/free-amazon-shopify-listing-visual-audit-grader) — 8-point pixel compliance check (#FFFFFF purity, 85% Amazon fill, zoom, mobile SERP preview & CTR leak).
+- [2027 Global 25-Marketplace Image Size & Spec Master Sheet](https://www.rewarx.com/lang/en/global-marketplace-image-size-spec-master-sheet-2027) — Searchable specs for Amazon, Shopify, TikTok Shop, Temu, Zalando, Noon, Rakuten, Coupang & more + CSV export.
+- [Live 2027 E-Commerce Fee, Tariff & Policy Countdown Tracker](https://www.rewarx.com/lang/en/ecommerce-2027-fee-tariff-policy-countdown-tracker) — Live countdowns + per-SKU margin simulator for Jan 15 FBA hikes & July 1 De Minimis repeal.
+- [19-Style 4K Commercial Visual & Prompt Gallery (20 Languages)](https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery)
+- [Live Merchant News & 2027 Discover Radar](https://www.rewarx.com/lang/en/ecommerce-news-discover-hub) · [Live RSS 2.0 Feed](https://www.rewarx.com/lang/en/rewarx-merchant-news-rss.xml) · [Editorial Research Desk](https://www.rewarx.com/lang/en/editorial-team-and-methodology)
