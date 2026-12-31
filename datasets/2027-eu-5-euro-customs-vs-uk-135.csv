@@ -1,0 +1,4 @@
+region,effective_date,border_fee_model,threshold_rule,aov_20_drag_pct,aov_70_bundle_drag_pct,calculator_url
+European Union (EU27),2026-11-01,EUR 3 customs duty + EUR 2 Union Handling Fee = EUR 5/item-type,Zero de minimis below EUR 150,25.0,7.1,https://www.rewarx.com/lang/en/eu-vat-ioss-cross-border-margin-calculator-2027
+United Kingdom (UK),2027-01-01,20% VAT collected at checkout; 0% customs duty <= GBP 135,GBP 135 duty relief retained until Oct 2028,0.0,0.0,https://www.rewarx.com/lang/en/eu-vat-ioss-cross-border-margin-calculator-2027
+United States (US),2027-07-01,Section 321 statutory repeal + 36%+ reciprocal/301 duties,Bulk ocean FOB container beats per-parcel air by $7-$11/unit,45.0,14.2,https://www.rewarx.com/lang/en/ecommerce-landed-cost-tariff-margin-calculator-2027

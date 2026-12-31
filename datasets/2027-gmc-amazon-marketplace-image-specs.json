@@ -1,0 +1,63 @@
+{
+  "dataset": "2027 Global E-Commerce Marketplace Product Image Compliance Specifications",
+  "updated": "2026-12-31",
+  "license": "CC-BY-4.0",
+  "source": "https://www.rewarx.com/lang/en/global-marketplace-image-size-spec-master-sheet-2027",
+  "free_batch_checker": "https://www.rewarx.com/lang/en/free-gmc-amazon-image-resolution-500px-compliance-checker",
+  "channels": [
+    {
+      "channel": "Google Merchant Center (Jan 31, 2027 Cutoff)",
+      "min_px": 500,
+      "apparel_rec_px": 800,
+      "optimal_px": 2000,
+      "aspect": "1:1",
+      "backdrop": "Pure #FFFFFF or clean lifestyle",
+      "max_mb": 16,
+      "critical_rule": "Hard disapproval below 500x500px starts Jan 31, 2027; mid-Jan auto-enhancement"
+    },
+    {
+      "channel": "Amazon Slot 1 Main Image",
+      "min_px": 1000,
+      "zoom_px": 1600,
+      "optimal_px": 2000,
+      "aspect": "1:1",
+      "backdrop": "Pure RGB(255,255,255) #FFFFFF",
+      "frame_fill_pct": 85,
+      "max_mb": 10,
+      "critical_rule": "Product must fill >=85% of frame; zero text/watermarks"
+    },
+    {
+      "channel": "Shopify PDP & Collection Grid",
+      "min_px": 1200,
+      "optimal_px": "1600x2000",
+      "aspect": "4:5",
+      "backdrop": "Unified brand stone/white",
+      "target_kb_webp": 135,
+      "critical_rule": "Keep LCP hero <140KB WebP/AVIF with explicit width/height"
+    },
+    {
+      "channel": "TikTok Shop & Noon MENA",
+      "min_px": 800,
+      "optimal_px": "1200x1600",
+      "aspect": "3:4",
+      "backdrop": "High-contrast original 4K",
+      "max_mb": 5,
+      "critical_rule": "IPPC automated perceptual-hash scan blocks copied supplier images"
+    },
+    {
+      "channel": "Pinterest Lens & Zalando EU",
+      "min_px": 1000,
+      "optimal_px": "1200x1800",
+      "aspect": "2:3",
+      "backdrop": "#F4F4F4 (Zalando) / Editorial (Pinterest)",
+      "critical_rule": "2:3 tall portrait lifts Pinterest saves 3.4x vs square"
+    },
+    {
+      "channel": "YouTube UCP / Reels / Amazon SBV",
+      "min_px": "1080x1920",
+      "aspect": "9:16 or 16:9",
+      "duration_sec": "10-15",
+      "critical_rule": "Silent-autoplay visual hook within first 2 seconds"
+    }
+  ]
+}

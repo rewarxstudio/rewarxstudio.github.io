@@ -1,0 +1,11 @@
+state,economic_nexus_revenue_usd,200_txn_rule_active,marketplace_sales_count,shipping_taxable,interactive_tool_url
+California,500000,No,Yes,Exempt if separately stated,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Texas,500000,No,Yes,Taxable if item taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+New York,500000,Dual (AND 100 txns),Yes,Taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Illinois,100000,No (repealed 2026),No,Taxable if mandatory delivery,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Florida,100000,No,No,Exempt if optional & stated,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Colorado,100000,No,No,Exempt if separable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Pennsylvania,100000,No,Yes,Taxable if item taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Washington,100000,No,Yes,Taxable if item taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+Georgia,100000,Yes (200 txns),No,Taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027
+North Carolina,100000,No (repealed),Yes,Taxable if item taxable,https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027

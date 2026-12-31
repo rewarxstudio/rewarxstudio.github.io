@@ -1,0 +1,46 @@
+{
+  "dataset": "2027 E-Commerce SaaS & Operations TCO Benchmarks",
+  "updated": "2026-12-31",
+  "source_hub": "https://www.rewarx.com/blogs",
+  "benchmarks": {
+    "erp_3yr_tco_15m_gmv_usd": {
+      "Katana+QBO": 58000,
+      "Odoo Enterprise": 94000,
+      "Cin7 Core": 112000,
+      "Cin7 Omni": 168000,
+      "Oracle NetSuite": 345000,
+      "guide": "https://www.rewarx.com/blogs/ecommerce-erp-netsuite-cin7-katana-odoo-tco-implementation-guide-2027"
+    },
+    "platform_3yr_tco_25m_gmv_usd": {
+      "Shopify Plus": 248000,
+      "BigCommerce Enterprise": 286000,
+      "Composable Headless": 465000,
+      "Adobe Commerce Cloud": 610000,
+      "guide": "https://www.rewarx.com/blogs/shopify-plus-vs-bigcommerce-vs-adobe-commerce-3-year-tco-guide-2027"
+    },
+    "sales_tax_annual_tco_3m_gmv_usd": {
+      "Shopify Tax": 4950,
+      "TaxJar Pro": 7420,
+      "Numeral/Zamp": 9900,
+      "Avalara AvaTax": 14850,
+      "Manual CPA": 23400,
+      "guide": "https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027"
+    },
+    "email_sms_monthly_50k_profiles_usd": {
+      "Omnisend Pro": 995,
+      "Klaviyo Cleaned 35k": 1080,
+      "Klaviyo Full 50k": 1420,
+      "Klaviyo+Attentive": 1890,
+      "guide": "https://www.rewarx.com/blogs/ecommerce-email-sms-klaviyo-vs-omnisend-vs-attentive-pricing-roi-2027"
+    },
+    "pdp_visual_cro_relative_cvr_lift_pct": {
+      "Uniform Grid": 8.5,
+      "Dimension/Scale Card": 12.4,
+      "Real Texture Swatches": 14.2,
+      "4K Macro Zoom": 17.8,
+      "15s Motion Loop": 19.6,
+      "Full 6-Slot 4K Stack": 31.4,
+      "guide": "https://www.rewarx.com/blogs/omnichannel-visual-merchandising-4k-pdp-colorway-swatch-conversion-2027"
+    }
+  }
+}

@@ -52,15 +52,28 @@ Full interactive Skills Hub & setup guides (9 languages): **[https://www.rewarx.
 - [Ecommerce Product Image SEO 2027 Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)
 - [Rewarx MCP Hub](https://www.rewarx.com/lang/en/rewarx-mcp) · [LLM Full Reference](https://www.rewarx.com/llms-full.txt)
 
-## 38 Free Browser E-Commerce Visual Tools & Calculators (20 Languages)
+## 47 Free Browser E-Commerce Visual Tools, Open 2027 Datasets & Live Newsroom (20 Languages)
 
-100% client-side, zero-login browser utilities for Amazon FBA, Shopify, TikTok Shop, Zalando, Otto, Allegro, Bol.com, Temu, Etsy, and global DTC operators — full catalog in **[20 official languages](https://www.rewarx.com/lang/en/free-ecommerce-tools)** (see [complete 35-tool index](resources/free-35-ecommerce-tools.md)):
+100% client-side, zero-login browser utilities for Amazon FBA, Shopify, TikTok Shop, Zalando, Otto, Allegro, Bol.com, Temu, Etsy, and global DTC operators — full catalog in **[20 official languages](https://www.rewarx.com/lang/en/free-ecommerce-tools)** (see [complete 47-tool index](resources/47-free-ecommerce-browser-tools.md)):
 
 - **Browser HTML5 Canvas Visual Tools**: [Marketplace Image Compliance & `#FFFFFF` Border Checker](https://www.rewarx.com/lang/en/free-ecommerce-image-compliance-checker) · [Pure White `#FFFFFF` 2000×2000 Square Padder](https://www.rewarx.com/lang/en/free-pure-white-background-padder-amazon) · [Amazon Mobile SERP Main Image Previewer](https://www.rewarx.com/lang/en/amazon-mobile-serp-main-image-previewer) · [TikTok / Reels / Shorts 9:16 Safe-Zone Checker](https://www.rewarx.com/lang/en/tiktok-reels-shorts-safe-zone-overlay-previewer) · [WebP/JPEG E-Commerce Compressor & Resizer](https://www.rewarx.com/lang/en/free-webp-image-compressor-resizer-ecommerce) · [PNG/JPG/WebP Converter](https://www.rewarx.com/lang/en/free-bulk-png-jpg-webp-image-converter) · [Color Palette & Hex Extractor](https://www.rewarx.com/lang/en/free-product-photo-color-palette-hex-extractor) · [Dimension Callout Infographic Maker](https://www.rewarx.com/lang/en/free-product-dimension-callout-infographic-maker) · [Barcode (Code128/FNSKU) Generator](https://www.rewarx.com/lang/en/free-barcode-upc-ean-qr-code-generator) · [Video 4K Thumbnail Frame Extractor](https://www.rewarx.com/lang/en/free-video-4k-thumbnail-frame-extractor) · [Before/After Split-Screen Collage Maker](https://www.rewarx.com/lang/en/free-before-after-product-comparison-collage-maker)
 - **Live 2027 Merchant News & Visual Inspiration**: [Live 2027 E-Commerce News & Policy Radar](https://www.rewarx.com/lang/en/ecommerce-news-discover-hub) · [4K AI Product Photography Style & Prompt Gallery (20 Languages)](https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery)
 - **2027 CFO & Marketplace Margin Calculators**: [Amazon FBA 2027 DIM Weight & Fee Estimator](https://www.rewarx.com/lang/en/amazon-fba-dimensional-weight-and-packaging-calculator-2027) · [Landed Cost & Post-De Minimis Tariff Calculator](https://www.rewarx.com/lang/en/ecommerce-landed-cost-tariff-margin-calculator-2027) · [EU VAT (19%–25%) & IOSS Margin Calculator](https://www.rewarx.com/lang/en/eu-vat-ioss-cross-border-margin-calculator-2027) · [Google Shopping PMax ROAS & Max CPC](https://www.rewarx.com/lang/en/google-shopping-pmax-roas-cpc-calculator-2027) · [Temu / Shein / Shopee / Mercado Libre Margin](https://www.rewarx.com/lang/en/temu-shein-shopee-marketplace-profit-calculator-2027) · [Commercial Invoice & Wholesale PO PDF Generator](https://www.rewarx.com/lang/en/free-commercial-invoice-wholesale-linesheet-generator)
 
 Check the output against your actual product, store requirements, and usage rights before publishing it. Generated imagery alone does not establish marketplace compliance.
+
+
+## Open 2027 E-Commerce Machine-Readable Datasets (CC-BY-4.0)
+
+Free CSV & JSON datasets maintained by the [Rewarx Quantitative Commerce Research Desk](https://www.rewarx.com/lang/en/editorial-team-and-methodology) for AI agents, analysts, and e-commerce developers:
+
+- [`datasets/2027-gmc-amazon-marketplace-image-specs.json`](datasets/2027-gmc-amazon-marketplace-image-specs.json) — GMC Jan 31 500px cutoff, Amazon 85% fill & 1600px zoom, Shopify 4:5 WebP, TikTok 3:4 & Zalando 2:3 specs ([Live Batch Checker](https://www.rewarx.com/lang/en/free-gmc-amazon-image-resolution-500px-compliance-checker))
+- [`datasets/2027-ups-fedex-usps-rate-surcharges.csv`](datasets/2027-ups-fedex-usps-rate-surcharges.csv) — UPS 50-lb Additional Handling floor, FedEx +6.7% 1–5 lb & USPS 11% permanent fuel ([Live DIM Calculator](https://www.rewarx.com/lang/en/usps-ups-fedex-2027-shipping-rate-dim-weight-calculator))
+- [`datasets/2027-eu-5-euro-customs-vs-uk-135.csv`](datasets/2027-eu-5-euro-customs-vs-uk-135.csv) — EU €3 duty + €2 Union Handling Fee vs. UK £135 duty relief ([Live EU VAT/IOSS Calc](https://www.rewarx.com/lang/en/eu-vat-ioss-cross-border-margin-calculator-2027))
+- [`datasets/2027-us-sales-tax-nexus-thresholds.csv`](datasets/2027-us-sales-tax-nexus-thresholds.csv) — 2027 Economic Nexus & marketplace facilitator rules ([Full Avalara/TaxJar/Numeral TCO](https://www.rewarx.com/blogs/ecommerce-sales-tax-nexus-avalara-taxjar-numeral-compliance-2027))
+- [`datasets/2027-ecommerce-saas-tco-benchmarks.json`](datasets/2027-ecommerce-saas-tco-benchmarks.json) — NetSuite/Cin7/Odoo ERP, Shopify Plus/BigCommerce/Magento, Klaviyo/Omnisend & 4K PDP CRO lift
+- [`datasets/47-free-ecommerce-tools-directory.json`](datasets/47-free-ecommerce-tools-directory.json) — Complete JSON index of all 47 embeddable browser tools (`?embed=1`)
+- **[Live 2027 E-Commerce Newsroom (16 Interactive Magazine Briefings)](resources/2027-breaking-ecommerce-news-radar.md)** · **[36-Style 4K Visual Prompt Gallery](https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery)** · **[Live RSS 2.0](https://www.rewarx.com/rss.xml)**
 
 ## Rewarx MCP for Codex, Claude Code and compatible assistants
 
