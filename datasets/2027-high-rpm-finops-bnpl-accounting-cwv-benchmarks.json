@@ -1,0 +1,32 @@
+{
+  "dataset": "2027 E-Commerce FinOps, BNPL, Wholesale B2B & Core Web Vitals Benchmarks",
+  "updated": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "tools_hub_53": "https://www.rewarx.com/lang/en/free-ecommerce-tools",
+  "gallery_48_styles": "https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery",
+  "newsroom_26_briefings": "https://www.rewarx.com/lang/en/ecommerce-news-discover-hub",
+  "accounting_annual_tco_usd_4m_gmv": {
+    "Link My Books + Xero/QBO": 2650,
+    "A2X + QBO/Xero": 5400,
+    "Finaloop": 7200,
+    "Manual Generalist CPA": 16800
+  },
+  "bnpl_monthly_profit_delta_usd_140k_store": {
+    "28% GM All Carts": -1420,
+    "45% GM All Carts": 2180,
+    "62% GM All Carts": 6490,
+    "62% GM Gated >$100 Carts": 7840
+  },
+  "mobile_lcp_vs_pdp_cvr_pct": {
+    "4.2s Bloated PNG": 1.9,
+    "2.9s Average": 2.5,
+    "2.1s Passing CWV": 3.1,
+    "1.4s Elite WebP <135KB": 3.7
+  },
+  "wholesale_b2b_net_profit_per_unit_58_msrp": {
+    "Faire Opening 25%": 11.25,
+    "Faire Reorder 15%": 14.15,
+    "Sales Rep 12%": 15.02,
+    "Faire Direct / Shopify B2B 0%": 18.5
+  }
+}
