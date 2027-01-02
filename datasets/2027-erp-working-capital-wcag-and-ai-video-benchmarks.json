@@ -1,0 +1,64 @@
+{
+  "dataset": "2027 E-Commerce ERP TCO, Working Capital Effective APR, Chargeback VAMP & WCAG 2.2 / EAA Benchmarks",
+  "updated": "2027-01-02",
+  "license": "CC-BY-4.0",
+  "tools_hub_58": "https://www.rewarx.com/lang/en/free-ecommerce-tools",
+  "mcp_hub": "https://www.rewarx.com/lang/en/rewarx-mcp",
+  "agent_skills_hub": "https://www.rewarx.com/lang/en/rewarx-agent-skills",
+  "erp_year1_tco_usd": {
+    "Inventory Planner": [
+      3600,
+      9500
+    ],
+    "Katana Cloud": [
+      9000,
+      19000
+    ],
+    "Cin7 Core": [
+      14000,
+      28000
+    ],
+    "Oracle NetSuite + Celigo": [
+      68000,
+      145000
+    ]
+  },
+  "working_capital_effective_apr_pct": {
+    "Bank LOC / SBA 7(a)": [
+      10.5,
+      13.5
+    ],
+    "Wayflyer / Clearco": [
+      24.0,
+      44.0
+    ],
+    "Shopify Capital (1.12 / 6mo)": [
+      41.1,
+      52.0
+    ]
+  },
+  "wcag_22_eaa_minimum_contrast": {
+    "AA Normal Text": 4.5,
+    "AA Large / UI": 3.0,
+    "AAA Enhanced": 7.0,
+    "Live Checker": "https://www.rewarx.com/lang/en/free-wcag-contrast-ecommerce-cta-accessibility-checker-2027"
+  },
+  "still_first_ai_video_2027_cost_per_sec_usd": {
+    "FLUX 3.1 Video (8 refs)": [
+      0.1,
+      0.12
+    ],
+    "Kling 4.0 (30s/10 keys)": [
+      0.07,
+      0.14
+    ],
+    "Gemini Omni 1.2 / Veo 3.1": [
+      0.05,
+      0.35
+    ],
+    "Runway Gen-4.5": [
+      0.18,
+      0.45
+    ]
+  }
+}

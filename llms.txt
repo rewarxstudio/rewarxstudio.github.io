@@ -36,7 +36,8 @@
 
 ## Open-Source CC-BY-4.0 Datasets & Tools Directory (GitHub Pages)
 
-- **Complete 58-Tool Machine-Readable Index (Embeddable via `?embed=1`)**: https://rewarxstudio.github.io/datasets/55-free-ecommerce-ai-tools-directory.json
+- **2027 ERP TCO, Working Capital APR, WCAG 2.2 & FLUX 3.1/Kling 4.0 Benchmarks JSON**: https://rewarxstudio.github.io/datasets/2027-erp-working-capital-wcag-and-ai-video-benchmarks.json
+- **Complete 58-Tool Machine-Readable Index (Embeddable via `?embed=1`)**: https://rewarxstudio.github.io/datasets/58-free-ecommerce-ai-tools-directory.json
 - **2027 Jan 2 Breaking Alerts CSV (CNY Feb 6, Amazon Jan 11 Bundles, Vine 80%, CES 2027, EU DPP Feb 18)**: https://rewarxstudio.github.io/datasets/2027-jan-2-cny-amazon-bundles-vine-ces-eu-dpp-alerts.csv
 - **2027 EU Regional Marketplaces (DACH/Allegro/Bol/Cdiscount) & AI Photo API TCO JSON**: https://rewarxstudio.github.io/datasets/2027-eu-dach-marketplaces-and-ai-photo-api-tco.json
 - **2027 U.S. Carrier, FBA, Visa VAMP & NRF Agentic Alerts CSV**: https://rewarxstudio.github.io/datasets/2027-jan-us-session-alerts-nrf-vamp-fba-usps.csv
