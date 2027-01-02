@@ -1,140 +1,98 @@
-# Rewarx Studio — Official Developer & MCP GitHub Portal
+# Rewarx Studio — Official Developer, MCP, Skills & 2027 E-Commerce Intelligence Portal
 
-> Public developer hub, reusable Skills, agent briefs, and live MCP workflow demonstrations for Rewarx Studio (https://www.rewarx.com), an AI product photography and virtual studio platform for e-commerce merchants and coding agents.
+> Public developer hub, 12 MIT-licensed Agent Skills (`SKILL.md`), live Remote MCP workflows, 58 zero-login browser tools (20 languages), and CC-BY-4.0 2027 e-commerce datasets for Rewarx Studio (https://www.rewarx.com), an AI 4K product photography and virtual studio platform for e-commerce merchants and coding agents.
 
-## Canonical Platform & MCP Endpoints
+## Canonical Platform, MCP & Agent Skills Endpoints
 
-- **Official Website**: https://www.rewarx.com/
-- **Rewarx MCP Hub (107+ Guides)**: https://www.rewarx.com/lang/en/rewarx-mcp
+- **Official Website (Start Free — No Card Needed)**: https://www.rewarx.com/
+- **Rewarx MCP Hub (107+ Guides & OAuth 2.1 Setup)**: https://www.rewarx.com/lang/en/rewarx-mcp
+- **Rewarx AI Agent Skills Hub (12 MIT-Licensed SKILL.md)**: https://www.rewarx.com/lang/en/rewarx-agent-skills
+- **Install Skills CLI**: `npx skills add rewarxstudio/rewarxstudio.github.io`
 - **Remote MCP Endpoint**: https://www.rewarx.com/mcp (Streamable HTTP, OAuth 2.1)
 - **Official MCP Registry**: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.rewarxstudio%2Frewarx/versions/1.0.0
 - **Primary LLM Reference**: https://www.rewarx.com/llms.txt
 - **Extended LLM Reference**: https://www.rewarx.com/llms-full.txt
+- **Live RSS 2.0 Merchant Intelligence Feed**: https://www.rewarx.com/rss.xml
 
-## Commercial Studio Tools on rewarx.com
+## Core Interactive Hubs (All 20 Official Languages)
+
+- **58 Free Zero-Login Browser Tools Hub (1,180 Live Pages)**: https://www.rewarx.com/lang/en/free-ecommerce-tools ([DE](https://www.rewarx.com/lang/de/free-ecommerce-tools) | [FR](https://www.rewarx.com/lang/fr/free-ecommerce-tools) | [ES](https://www.rewarx.com/lang/es/free-ecommerce-tools) | [JA](https://www.rewarx.com/lang/ja/free-ecommerce-tools) | [KO](https://www.rewarx.com/lang/ko/free-ecommerce-tools) | [ZH](https://www.rewarx.com/lang/zh/free-ecommerce-tools) | [AR](https://www.rewarx.com/lang/ar/free-ecommerce-tools))
+- **54-Style 4K Product Photography & Prompt Gallery (20 Languages)**: https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery
+- **2027 E-Commerce × AI Command Hub (16 Benchmarks + 5 20-Lang Playbooks)**: https://www.rewarx.com/lang/en/ecommerce-ai-hub-models-workflows-radar
+- **2027 Breaking E-Commerce Newsroom & Policy Radar (31 Interactive Briefings)**: https://www.rewarx.com/lang/en/ecommerce-news-discover-hub
+- **Editorial & Quantitative Research Methodology**: https://www.rewarx.com/lang/en/editorial-team-and-methodology
+
+## Commercial 4K Studio Tools on rewarx.com
 
 - [AI Photography Studio](https://www.rewarx.com/tools/photography-studio.html)
-- [AI Background Remover](https://www.rewarx.com/tools/ai-background-remover.html)
+- [AI Background Remover (#FFFFFF 4K PNG)](https://www.rewarx.com/tools/ai-background-remover.html)
 - [AI Model Studio](https://www.rewarx.com/tools/model-studio.html)
 - [Ghost Mannequin Studio](https://www.rewarx.com/tools/ghost-mannequin.html)
 - [AI Virtual Model Try-On](https://www.rewarx.com/tools/virtual-model-try-on.html)
 - [Mockup Generator](https://www.rewarx.com/tools/mockup-generator.html)
 - [Shopify AI Toolkit](https://www.rewarx.com/tools/shopify-ai-toolkit.html)
-- [Commercial Ad Poster](https://www.rewarx.com/tools/commercial-ad-poster.html)
-- [Rewarx Merchant API](https://www.rewarx.com/tools/rewarx-api.html)
+- [Commercial Ad Poster Maker](https://www.rewarx.com/tools/commercial-ad-poster.html)
+- [Rewarx Merchant REST API](https://www.rewarx.com/tools/rewarx-api.html)
 
-## Public Demos, Skills & Docs on This Portal
+## Open-Source CC-BY-4.0 Datasets & Tools Directory (GitHub Pages)
+
+- **Complete 58-Tool Machine-Readable Index (Embeddable via `?embed=1`)**: https://rewarxstudio.github.io/datasets/55-free-ecommerce-ai-tools-directory.json
+- **2027 Jan 2 Breaking Alerts CSV (CNY Feb 6, Amazon Jan 11 Bundles, Vine 80%, CES 2027, EU DPP Feb 18)**: https://rewarxstudio.github.io/datasets/2027-jan-2-cny-amazon-bundles-vine-ces-eu-dpp-alerts.csv
+- **2027 EU Regional Marketplaces (DACH/Allegro/Bol/Cdiscount) & AI Photo API TCO JSON**: https://rewarxstudio.github.io/datasets/2027-eu-dach-marketplaces-and-ai-photo-api-tco.json
+- **2027 U.S. Carrier, FBA, Visa VAMP & NRF Agentic Alerts CSV**: https://rewarxstudio.github.io/datasets/2027-jan-us-session-alerts-nrf-vamp-fba-usps.csv
+- **2027 FinOps, Accounting, BNPL, B2B Wholesale & WebP CWV Benchmarks JSON**: https://rewarxstudio.github.io/datasets/2027-high-rpm-finops-bnpl-accounting-cwv-benchmarks.json
+- **2027 AI Image & Video Models Benchmark JSON**: https://rewarxstudio.github.io/datasets/2027-ecommerce-ai-image-video-models-benchmark.json
+- **Open-Source GMC 500px & Amazon 85% Image Compliance Linter (MIT CLI & GitHub Action)**: https://github.com/keblezhu-eng/ecommerce-image-compliance-linter
+- **Open Benchmarks Repository (CC-BY-4.0)**: https://github.com/keblezhu-eng/2027-ecommerce-benchmarks-datasets
+
+## Flagship Free Zero-Login Browser Utilities (Selection From All 58 Tools)
+
+- **Visual & Compliance Canvas Tools**:
+  - [0–100 Amazon & Shopify Listing Visual Audit Grader](https://www.rewarx.com/lang/en/free-amazon-shopify-listing-visual-audit-grader)
+  - [GMC 500px / 2000px Batch Image Resolution Compliance Checker (#44)](https://www.rewarx.com/lang/en/free-gmc-amazon-image-resolution-500px-compliance-checker)
+  - [Free WebP/JPG E-Commerce Image Speed & LCP Compressor (#52)](https://www.rewarx.com/lang/en/free-webp-avif-jpg-ecommerce-image-speed-lcp-compressor-2027)
+  - [Free WCAG 2.2 & EU EAA Button Color Contrast Checker (#58)](https://www.rewarx.com/lang/en/free-wcag-contrast-ecommerce-cta-accessibility-checker-2027)
+  - [Pure White #FFFFFF 2000×2000 Square Padder](https://www.rewarx.com/lang/en/free-pure-white-background-padder-amazon)
+  - [TikTok / Reels / Shorts 9:16 Safe-Zone Overlay Previewer](https://www.rewarx.com/lang/en/tiktok-reels-shorts-safe-zone-overlay-previewer)
+  - [Amazon Mobile SERP Main Image Previewer](https://www.rewarx.com/lang/en/amazon-mobile-serp-main-image-previewer)
+  - [Product Dimension & Callout Infographic Maker](https://www.rewarx.com/lang/en/free-product-dimension-callout-infographic-maker)
+- **2027 AI, GEO & FinOps Calculators**:
+  - [2027 AI Image & Video Model Cost ROI Calculator (#48)](https://www.rewarx.com/lang/en/ecommerce-ai-image-video-model-cost-roi-calculator-2027)
+  - [4K Product Photography & Video Prompt Builder (#49)](https://www.rewarx.com/lang/en/free-ai-product-photography-video-prompt-builder-2027)
+  - [Free E-Commerce GEO `/llms.txt` & `/shop.md` Generator (#50)](https://www.rewarx.com/lang/en/free-ecommerce-geo-llms-txt-shop-md-ai-search-generator)
+  - [2027 BNPL Merchant Fee & Net Margin ROI Calculator (#51)](https://www.rewarx.com/lang/en/ecommerce-bnpl-klarna-affirm-shop-pay-merchant-fee-roi-calculator-2027)
+  - [2027 B2B Wholesale, Faire & Net-30 Margin Calculator (#53)](https://www.rewarx.com/lang/en/wholesale-b2b-faire-net30-margin-keystone-pricing-calculator-2027)
+  - [2027 Cross-Border FX Spread & Ad-Card Cashback Calculator (#54)](https://www.rewarx.com/lang/en/ecommerce-fx-spread-credit-card-cashback-savings-calculator-2027)
+  - [2027 Returns Exchange Recovery & Subscription LTV Calculator (#55)](https://www.rewarx.com/lang/en/ecommerce-returns-exchange-retention-subscription-ltv-calculator-2027)
+  - [2027 Safety Stock, Reorder Point (ROP) & Working Capital Calculator (#56)](https://www.rewarx.com/lang/en/ecommerce-safety-stock-reorder-point-working-capital-calculator-2027)
+  - [2027 Working Capital & MCA True Effective APR Calculator (#57)](https://www.rewarx.com/lang/en/ecommerce-working-capital-mca-effective-apr-cashflow-calculator-2027)
+  - [USPS 11% Fuel / UPS / FedEx 2027 Shipping & DIM Calculator (#37)](https://www.rewarx.com/lang/en/usps-ups-fedex-2027-shipping-rate-dim-weight-calculator)
+  - [Bundle & Tiered Pricing Margin Builder (#45)](https://www.rewarx.com/lang/en/free-ecommerce-bundle-discount-tiered-pricing-builder)
+
+## Public Demos, Skills & Core Commercial Comparisons on rewarx.com
 
 - [Six Live MCP Workflow Demonstrations](https://rewarxstudio.github.io/examples/mcp-six-workflows/)
 - [MCP Workflow Library](https://rewarxstudio.github.io/docs/mcp-workflow-library.html)
 - [API Quickstart](https://rewarxstudio.github.io/docs/api-quickstart.html)
 - [Agent Production Brief](https://rewarxstudio.github.io/workflows/rewarx-agent-production-brief.html)
-- [2027 Ecommerce Product Image SEO Guide](https://www.rewarx.com/blogs/ecommerce-product-image-seo-2027)
-
-## Platform Comparisons on rewarx.com
-
-- [Rewarx Studio vs Alternatives](https://www.rewarx.com/lang/en/rewarx-studio-alternatives)
-- [Photoroom Alternative for E-Commerce](https://www.rewarx.com/lang/en/photoroom-alternative-ecommerce)
-- [Flair.ai Alternative for E-Commerce](https://www.rewarx.com/lang/en/flair-ai-alternative-ecommerce)
-- [Pebblely & Claid.ai Alternative](https://www.rewarx.com/lang/en/pebblely-claid-alternative-ecommerce)
-
-## Commercial E-Commerce Workflows on rewarx.com
-
+- [Rewarx Studio vs Alternatives (2027 Test)](https://www.rewarx.com/lang/en/rewarx-studio-alternatives)
+- [Photoroom Alternative for E-Commerce (2027)](https://www.rewarx.com/lang/en/photoroom-alternative-ecommerce)
+- [Flair.ai Alternative for E-Commerce (2027)](https://www.rewarx.com/lang/en/flair-ai-alternative-ecommerce)
+- [Pebblely & Claid.ai Alternative (2027)](https://www.rewarx.com/lang/en/pebblely-claid-alternative-ecommerce)
 - [AI Product Photography for Shopify](https://www.rewarx.com/lang/en/ai-product-photography-for-shopify)
 - [Amazon White Background Product Photo AI](https://www.rewarx.com/lang/en/amazon-white-background-product-photo-ai)
 - [AI Ghost Mannequin Apparel Photography](https://www.rewarx.com/lang/en/ai-ghost-mannequin-apparel-photography)
-- [AI Mockup Generator for E-Commerce & Packaging](https://www.rewarx.com/lang/en/ai-mockup-generator-ecommerce-packaging)
-
-## Industry-Specific E-Commerce Visual Guides on rewarx.com
-
+- [AI Virtual Try-On for Apparel E-Commerce](https://www.rewarx.com/lang/en/ai-virtual-try-on-apparel-ecommerce)
 - [AI Jewelry Product Photography Studio](https://www.rewarx.com/lang/en/ai-jewelry-product-photography-studio)
 - [AI Cosmetics & Beauty Product Photography](https://www.rewarx.com/lang/en/ai-cosmetics-beauty-product-photography)
 - [AI Etsy Listing Product Photo Generator](https://www.rewarx.com/lang/en/ai-etsy-listing-product-photo-generator)
-- [AI Virtual Try-On for Apparel E-Commerce](https://www.rewarx.com/lang/en/ai-virtual-try-on-apparel-ecommerce)
+- [AI Product Photography for TikTok Shop](https://www.rewarx.com/lang/en/ai-product-photography-for-tiktok-shop)
 
-## Multilingual Commercial Guides (DE / FR / ES / JA)
+## Official AI Agent Skills (`npx skills add rewarxstudio/rewarxstudio.github.io`)
 
-- Shopify AI Product Photography: [DE](https://www.rewarx.com/lang/de/ai-product-photography-for-shopify) | [FR](https://www.rewarx.com/lang/fr/ai-product-photography-for-shopify) | [ES](https://www.rewarx.com/lang/es/ai-product-photography-for-shopify) | [JA](https://www.rewarx.com/lang/ja/ai-product-photography-for-shopify)
-- Rewarx Studio vs Alternatives: [DE](https://www.rewarx.com/lang/de/rewarx-studio-alternatives) | [FR](https://www.rewarx.com/lang/fr/rewarx-studio-alternatives) | [ES](https://www.rewarx.com/lang/es/rewarx-studio-alternatives) | [JA](https://www.rewarx.com/lang/ja/rewarx-studio-alternatives)
-- Vinted & Apparel Photo Guide: [DE](https://www.rewarx.com/lang/de/vinted-clothing-photo-enhancer-ai-fast) | [FR](https://www.rewarx.com/lang/fr/vinted-clothing-photo-enhancer-ai-fast) | [ES](https://www.rewarx.com/lang/es/vinted-clothing-photo-enhancer-ai-fast) | [JA](https://www.rewarx.com/lang/ja/vinted-clothing-photo-enhancer-ai-fast)
-
-- Photoroom Alternative: [DE](https://www.rewarx.com/lang/de/photoroom-alternative-ecommerce) | [FR](https://www.rewarx.com/lang/fr/photoroom-alternative-ecommerce) | [ES](https://www.rewarx.com/lang/es/photoroom-alternative-ecommerce) | [JA](https://www.rewarx.com/lang/ja/photoroom-alternative-ecommerce)
-- Flair.ai Alternative: [DE](https://www.rewarx.com/lang/de/flair-ai-alternative-ecommerce) | [FR](https://www.rewarx.com/lang/fr/flair-ai-alternative-ecommerce) | [ES](https://www.rewarx.com/lang/es/flair-ai-alternative-ecommerce) | [JA](https://www.rewarx.com/lang/ja/flair-ai-alternative-ecommerce)
-- Pebblely & Claid.ai Alternative: [DE](https://www.rewarx.com/lang/de/pebblely-claid-alternative-ecommerce) | [FR](https://www.rewarx.com/lang/fr/pebblely-claid-alternative-ecommerce) | [ES](https://www.rewarx.com/lang/es/pebblely-claid-alternative-ecommerce) | [JA](https://www.rewarx.com/lang/ja/pebblely-claid-alternative-ecommerce)
-- Amazon White Background AI: [DE](https://www.rewarx.com/lang/de/amazon-white-background-product-photo-ai) | [FR](https://www.rewarx.com/lang/fr/amazon-white-background-product-photo-ai) | [ES](https://www.rewarx.com/lang/es/amazon-white-background-product-photo-ai) | [JA](https://www.rewarx.com/lang/ja/amazon-white-background-product-photo-ai)
-- AI Ghost Mannequin: [DE](https://www.rewarx.com/lang/de/ai-ghost-mannequin-apparel-photography) | [FR](https://www.rewarx.com/lang/fr/ai-ghost-mannequin-apparel-photography) | [ES](https://www.rewarx.com/lang/es/ai-ghost-mannequin-apparel-photography) | [JA](https://www.rewarx.com/lang/ja/ai-ghost-mannequin-apparel-photography)
-- AI Mockup Generator: [DE](https://www.rewarx.com/lang/de/ai-mockup-generator-ecommerce-packaging) | [FR](https://www.rewarx.com/lang/fr/ai-mockup-generator-ecommerce-packaging) | [ES](https://www.rewarx.com/lang/es/ai-mockup-generator-ecommerce-packaging) | [JA](https://www.rewarx.com/lang/ja/ai-mockup-generator-ecommerce-packaging)
-- AI Jewelry Photography: [DE](https://www.rewarx.com/lang/de/ai-jewelry-product-photography-studio) | [FR](https://www.rewarx.com/lang/fr/ai-jewelry-product-photography-studio) | [ES](https://www.rewarx.com/lang/es/ai-jewelry-product-photography-studio) | [JA](https://www.rewarx.com/lang/ja/ai-jewelry-product-photography-studio)
-- AI Cosmetics Photography: [DE](https://www.rewarx.com/lang/de/ai-cosmetics-beauty-product-photography) | [FR](https://www.rewarx.com/lang/fr/ai-cosmetics-beauty-product-photography) | [ES](https://www.rewarx.com/lang/es/ai-cosmetics-beauty-product-photography) | [JA](https://www.rewarx.com/lang/ja/ai-cosmetics-beauty-product-photography)
-- AI Etsy Photo Generator: [DE](https://www.rewarx.com/lang/de/ai-etsy-listing-product-photo-generator) | [FR](https://www.rewarx.com/lang/fr/ai-etsy-listing-product-photo-generator) | [ES](https://www.rewarx.com/lang/es/ai-etsy-listing-product-photo-generator) | [JA](https://www.rewarx.com/lang/ja/ai-etsy-listing-product-photo-generator)
-- AI Virtual Try-On Apparel: [DE](https://www.rewarx.com/lang/de/ai-virtual-try-on-apparel-ecommerce) | [FR](https://www.rewarx.com/lang/fr/ai-virtual-try-on-apparel-ecommerce) | [ES](https://www.rewarx.com/lang/es/ai-virtual-try-on-apparel-ecommerce) | [JA](https://www.rewarx.com/lang/ja/ai-virtual-try-on-apparel-ecommerce)
-
-## Multilingual Commercial Guides Wave 2 (NL / IT / PT / KO — 52 Pages)
-
-- Shopify AI Product Photography: [NL](https://www.rewarx.com/lang/nl/ai-product-photography-for-shopify) | [IT](https://www.rewarx.com/lang/it/ai-product-photography-for-shopify) | [PT](https://www.rewarx.com/lang/pt/ai-product-photography-for-shopify) | [KO](https://www.rewarx.com/lang/ko/ai-product-photography-for-shopify)
-- Rewarx Studio vs Alternatives: [NL](https://www.rewarx.com/lang/nl/rewarx-studio-alternatives) | [IT](https://www.rewarx.com/lang/it/rewarx-studio-alternatives) | [PT](https://www.rewarx.com/lang/pt/rewarx-studio-alternatives) | [KO](https://www.rewarx.com/lang/ko/rewarx-studio-alternatives)
-- Photoroom Alternative: [NL](https://www.rewarx.com/lang/nl/photoroom-alternative-ecommerce) | [IT](https://www.rewarx.com/lang/it/photoroom-alternative-ecommerce) | [PT](https://www.rewarx.com/lang/pt/photoroom-alternative-ecommerce) | [KO](https://www.rewarx.com/lang/ko/photoroom-alternative-ecommerce)
-- AI Ghost Mannequin: [NL](https://www.rewarx.com/lang/nl/ai-ghost-mannequin-apparel-photography) | [IT](https://www.rewarx.com/lang/it/ai-ghost-mannequin-apparel-photography) | [PT](https://www.rewarx.com/lang/pt/ai-ghost-mannequin-apparel-photography) | [KO](https://www.rewarx.com/lang/ko/ai-ghost-mannequin-apparel-photography)
-- AI Virtual Try-On Apparel: [NL](https://www.rewarx.com/lang/nl/ai-virtual-try-on-apparel-ecommerce) | [IT](https://www.rewarx.com/lang/it/ai-virtual-try-on-apparel-ecommerce) | [PT](https://www.rewarx.com/lang/pt/ai-virtual-try-on-apparel-ecommerce) | [KO](https://www.rewarx.com/lang/ko/ai-virtual-try-on-apparel-ecommerce)
-- AI Jewelry & Cosmetics: [NL Jewelry](https://www.rewarx.com/lang/nl/ai-jewelry-product-photography-studio) | [IT Jewelry](https://www.rewarx.com/lang/it/ai-jewelry-product-photography-studio) | [PT Beauty](https://www.rewarx.com/lang/pt/ai-cosmetics-beauty-product-photography) | [KO Beauty](https://www.rewarx.com/lang/ko/ai-cosmetics-beauty-product-photography)
-
-## Official Rewarx AI Agent Skills (`npx skills add rewarxstudio/rewarxstudio.github.io`)
-
-- **Rewarx Agent Skills Hub (EN)**: https://www.rewarx.com/lang/en/rewarx-agent-skills
-- **Claude Code Product Photography Skill**: https://www.rewarx.com/lang/en/claude-code-ecommerce-product-photography-skill
-- **Cursor & Codex Product Photography Skill**: https://www.rewarx.com/lang/en/cursor-codex-product-photography-skill
-- **Antigravity & Gemini CLI Skill**: https://www.rewarx.com/lang/en/antigravity-gemini-cli-product-photography-skill
-- **OpenClaw E-Commerce Visual Skill**: https://www.rewarx.com/lang/en/openclaw-ecommerce-product-photography-skill
-- **Multilingual Skills Hub**: [DE](https://www.rewarx.com/lang/de/rewarx-agent-skills) | [FR](https://www.rewarx.com/lang/fr/rewarx-agent-skills) | [ES](https://www.rewarx.com/lang/es/rewarx-agent-skills) | [JA](https://www.rewarx.com/lang/ja/rewarx-agent-skills) | [NL](https://www.rewarx.com/lang/nl/rewarx-agent-skills) | [IT](https://www.rewarx.com/lang/it/rewarx-agent-skills) | [PT](https://www.rewarx.com/lang/pt/rewarx-agent-skills) | [KO](https://www.rewarx.com/lang/ko/rewarx-agent-skills)
-- **Installable SKILL.md Catalog (12 Skills)**: `npx skills add rewarxstudio/rewarxstudio.github.io`
-
-## 20-Language Global Matrix (560 Commercial & Agent Skill Landing Pages)
-
+- [Rewarx Agent Skills Hub (12 SKILL.md)](https://www.rewarx.com/lang/en/rewarx-agent-skills)
+- [Claude Code Product Photography Skill](https://www.rewarx.com/lang/en/claude-code-ecommerce-product-photography-skill)
+- [Cursor & Codex Product Photography Skill](https://www.rewarx.com/lang/en/cursor-codex-product-photography-skill)
+- [Antigravity & Gemini CLI Product Photography Skill](https://www.rewarx.com/lang/en/antigravity-gemini-cli-product-photography-skill)
+- [OpenClaw E-Commerce Visual Skill](https://www.rewarx.com/lang/en/openclaw-ecommerce-product-photography-skill)
 - **All 20 Official Locales**: `en`, `de`, `fr`, `es`, `nl`, `it`, `pt`, `zh`, `tw`, `pl`, `sv`, `da`, `no`, `fi`, `cs`, `ro`, `tr`, `ja`, `ko`, `ar`
-- **Additional Agent & Automation Hubs (EN + 19 Locales)**:
-  - [Windsurf, GitHub Copilot & Cline Skill](https://www.rewarx.com/lang/en/windsurf-copilot-cline-ecommerce-skill)
-  - [n8n, Make & Zapier Product Photography Automation](https://www.rewarx.com/lang/en/n8n-make-zapier-ai-product-photography)
-  - [AI Product Photography Skill (4K Studio)](https://www.rewarx.com/lang/en/ai-product-photography-skill)
-  - [AI Background Remover for E-Commerce (#FFFFFF)](https://www.rewarx.com/lang/en/ai-background-remover-for-ecommerce)
-  - [AI Fashion Model Generator & Flat-Lay to On-Model](https://www.rewarx.com/lang/en/ai-fashion-model-generator-ecommerce)
-  - [AI E-Commerce Ad Poster Maker](https://www.rewarx.com/lang/en/ai-ecommerce-ad-poster-maker)
-  - [AI Product Photography for TikTok Shop](https://www.rewarx.com/lang/en/ai-product-photography-for-tiktok-shop)
-  - [AI Product Photography for eBay, Walmart & WooCommerce](https://www.rewarx.com/lang/en/ai-product-photography-for-ebay-walmart-woocommerce)
-  - [AI Shoes, Furniture & Electronics Photography](https://www.rewarx.com/lang/en/ai-shoes-furniture-electronics-product-photography)
-  - [Free AI Product Photography Generator, API & MCP](https://www.rewarx.com/lang/en/free-ai-product-photography-generator-api)
-- **Additional Regional Hubs**: [ZH](https://www.rewarx.com/lang/zh/rewarx-agent-skills) | [TW](https://www.rewarx.com/lang/tw/rewarx-agent-skills) | [PL](https://www.rewarx.com/lang/pl/rewarx-agent-skills) | [SV](https://www.rewarx.com/lang/sv/rewarx-agent-skills) | [DA](https://www.rewarx.com/lang/da/rewarx-agent-skills) | [NO](https://www.rewarx.com/lang/no/rewarx-agent-skills) | [FI](https://www.rewarx.com/lang/fi/rewarx-agent-skills) | [CS](https://www.rewarx.com/lang/cs/rewarx-agent-skills) | [RO](https://www.rewarx.com/lang/ro/rewarx-agent-skills) | [TR](https://www.rewarx.com/lang/tr/rewarx-agent-skills) | [AR](https://www.rewarx.com/lang/ar/rewarx-agent-skills)
-
-## 38 Free Browser Visual Utilities & Seller Calculators (All 20 Official Languages = 720 Pages)
-
-- **Global 35-Tool Hub (20 Locales)**: https://www.rewarx.com/lang/en/free-ecommerce-tools ([DE](https://www.rewarx.com/lang/de/free-ecommerce-tools) | [FR](https://www.rewarx.com/lang/fr/free-ecommerce-tools) | [ES](https://www.rewarx.com/lang/es/free-ecommerce-tools) | [JA](https://www.rewarx.com/lang/ja/free-ecommerce-tools) | [KO](https://www.rewarx.com/lang/ko/free-ecommerce-tools) | [ZH](https://www.rewarx.com/lang/zh/free-ecommerce-tools) | [AR](https://www.rewarx.com/lang/ar/free-ecommerce-tools))
-- **Browser HTML5 Canvas Visual Tools**:
-  - [Marketplace Image Compliance & #FFFFFF Border Checker](https://www.rewarx.com/lang/en/free-ecommerce-image-compliance-checker)
-  - [Pure White #FFFFFF 2000x2000 Square Padder](https://www.rewarx.com/lang/en/free-pure-white-background-padder-amazon)
-  - [Amazon Mobile SERP Main Image Previewer](https://www.rewarx.com/lang/en/amazon-mobile-serp-main-image-previewer)
-  - [TikTok / Reels / Shorts 9:16 Safe-Zone Checker](https://www.rewarx.com/lang/en/tiktok-reels-shorts-safe-zone-overlay-previewer)
-  - [WebP/JPEG E-Commerce Image Compressor & Resizer](https://www.rewarx.com/lang/en/free-webp-image-compressor-resizer-ecommerce)
-  - [Bulk PNG/JPG/WebP Converter](https://www.rewarx.com/lang/en/free-bulk-png-jpg-webp-image-converter)
-  - [Product Color Palette & Hex Swatch Extractor](https://www.rewarx.com/lang/en/free-product-photo-color-palette-hex-extractor)
-  - [Product Dimension & Callout Infographic Maker](https://www.rewarx.com/lang/en/free-product-dimension-callout-infographic-maker)
-  - [Packaging Barcode (Code128/FNSKU) Generator](https://www.rewarx.com/lang/en/free-barcode-upc-ean-qr-code-generator)
-  - [Video 4K Thumbnail Frame Extractor](https://www.rewarx.com/lang/en/free-video-4k-thumbnail-frame-extractor)
-  - [Before/After Split-Screen Comparison Maker](https://www.rewarx.com/lang/en/free-before-after-product-comparison-collage-maker)
-  - [Commercial Invoice & Wholesale PO PDF Generator](https://www.rewarx.com/lang/en/free-commercial-invoice-wholesale-linesheet-generator)
-- **Live 2027 Breaking Merchant News & 4K Style Gallery**:
-  - [Live 2027 Merchant News & Policy Radar](https://www.rewarx.com/lang/en/ecommerce-news-discover-hub)
-  - [4K AI Product Photography Style & Prompt Gallery (20 Languages)](https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery)
-  - [Amazon Jan 15, 2027 FBA Fee Hike & Oversize Correction](https://www.rewarx.com/blogs/amazon-jan-15-2027-fba-fee-hike-oversize-correction-margin-guide)
-  - [Shopify shop.md & Universal Commerce Protocol (UCP)](https://www.rewarx.com/blogs/shopify-shop-md-universal-commerce-protocol-ucp-agentic-2027)
-  - [July 1, 2027 De Minimis Repeal & 36%+ Tariff Math](https://www.rewarx.com/blogs/de-minimis-repeal-july-2027-36-percent-tariffs-temu-shein-tiktok)
-  - [Google AI Mode Shopping & Direct Offers (2027)](https://www.rewarx.com/blogs/google-ai-mode-sponsored-shopping-direct-offers-feed-guide-2027)
-  - [Meta Andromeda & Advantage+ Sales Overhaul (2027)](https://www.rewarx.com/blogs/meta-andromeda-lattice-advantage-plus-sales-creative-2027)
-- **20-Language Competitor Alternatives & Global Marketplace Studios**:
-  - [PhotoRoom Alternative](https://www.rewarx.com/lang/en/photoroom-alternative-ai-product-photography) | [Flair AI Alternative](https://www.rewarx.com/lang/en/flair-ai-alternative-product-photography) | [Pebblely Alternative](https://www.rewarx.com/lang/en/pebblely-alternative-ai-product-studio) | [Botika Alternative](https://www.rewarx.com/lang/en/botika-alternative-ai-fashion-models) | [Claid AI Alternative](https://www.rewarx.com/lang/en/claid-ai-alternative-ecommerce-upscaling) | [Pixelcut Alternative](https://www.rewarx.com/lang/en/pixelcut-alternative-4k-product-photography)
-  - [Amazon 4K Studio](https://www.rewarx.com/lang/en/amazon-product-photography-ai-studio) | [Shopify 4K Studio](https://www.rewarx.com/lang/en/shopify-product-photography-ai-studio) | [TikTok Shop Studio](https://www.rewarx.com/lang/en/tiktok-shop-product-video-photo-ai-studio) | [Zalando/Otto/Allegro EU Studio](https://www.rewarx.com/lang/en/zalando-otto-allegro-eu-marketplace-ai-studio) | [Rakuten/Coupang/Shopee APAC Studio](https://www.rewarx.com/lang/en/rakuten-coupang-shopee-apac-marketplace-ai-studio)
-
-### Latest 2027 Flagship Interactive Releases & Feeds (Dec 29, 2026)
-- [0–100 Product Photo Visual Audit Grader (HTML5 Canvas)](https://www.rewarx.com/lang/en/free-amazon-shopify-listing-visual-audit-grader) — 8-point pixel compliance check (#FFFFFF purity, 85% Amazon fill, zoom, mobile SERP preview & CTR leak).
-- [2027 Global 25-Marketplace Image Size & Spec Master Sheet](https://www.rewarx.com/lang/en/global-marketplace-image-size-spec-master-sheet-2027) — Searchable specs for Amazon, Shopify, TikTok Shop, Temu, Zalando, Noon, Rakuten, Coupang & more + CSV export.
-- [Live 2027 E-Commerce Fee, Tariff & Policy Countdown Tracker](https://www.rewarx.com/lang/en/ecommerce-2027-fee-tariff-policy-countdown-tracker) — Live countdowns + per-SKU margin simulator for Jan 15 FBA hikes & July 1 De Minimis repeal.
-- [19-Style 4K Commercial Visual & Prompt Gallery (20 Languages)](https://www.rewarx.com/lang/en/ai-product-photography-4k-style-gallery)
-- [Live Merchant News & 2027 Discover Radar](https://www.rewarx.com/lang/en/ecommerce-news-discover-hub) · [Live RSS 2.0 Feed](https://www.rewarx.com/lang/en/rewarx-merchant-news-rss.xml) · [Editorial Research Desk](https://www.rewarx.com/lang/en/editorial-team-and-methodology)
